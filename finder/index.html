@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko" data-root="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>3초 내 맞춤 찾기 | 긍정양육 매거진 마음결</title>
+  <meta name="description" content="자녀 연령, 가족 형태, 관심 주제, 거주 지역을 선택해 우리 집에 꼭 맞는 긍정양육 가이드와 대구 공적 자원을 바로 찾아보세요.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="긍정양육 매거진 마음결">
+  <meta property="og:title" content="3초 내 맞춤 찾기 | 긍정양육 매거진 마음결">
+  <meta property="og:description" content="자녀 연령, 가족 형태, 관심 주제, 거주 지역을 선택해 우리 집에 꼭 맞는 긍정양육 가이드와 대구 공적 자원을 바로 찾아보세요.">
+  <meta property="og:image" content="https://sinssang.github.io/maumgyeol/assets/ill/hero_12.jpg">
+  <meta property="og:url" content="https://sinssang.github.io/maumgyeol/finder/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/magazine.css">
+  <script>window.MAUMGYEOL_CONFIG={"apiMode":"local","apiEndpoint":"","siteTitle":"마음결","publisher":"대구광역시아동보호전문기관"};</script>
+</head>
+<body data-page="finder">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="../">
+      <span class="brand-mark">마음결<span class="brand-mark-dot">.</span></span>
+      <span class="brand-tag">긍정양육 매거진</span>
+    </a>
+    <div class="header-search-wrap">
+      <button type="button" class="header-search-btn" id="btn-open-search" aria-label="통합 검색 열기">
+        <span class="header-search-left"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14"/></svg><span class="hs-text">아티클·대화 카드·대구 복지자원 716건·행사 통합 검색</span></span>
+        <span class="kbd-hint">/</span>
+      </button>
+    </div>
+    <div class="header-actions">
+      <a class="btn-pill primary" href="../finder/"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>내 맞춤 찾기</span></a>
+      <button type="button" class="btn-pill" id="btn-bookmarks" aria-label="북마크함 열기">
+        <svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 2.2h8v11.6L8 11 4 13.8z"/></svg><span class="hide-sm">북마크함</span><span class="badge-count" id="bookmark-count">0</span>
+      </button>
+      <button type="button" class="btn-icon-only" id="btn-theme-toggle" aria-label="화면 테마 전환"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.4 9.6A5.6 5.6 0 0 1 6.4 2.6a5.6 5.6 0 1 0 7 7z"/></svg></button>
+    </div>
+  </div>
+</header>
+<nav class="lounge-nav-bar" aria-label="15개 주제별 라운지">
+  <div class="container lounge-nav-inner">
+    <button type="button" class="btn-all-lounges" id="btn-all-lounges" aria-expanded="false" aria-controls="lounge-drawer"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.4 4h11.2M2.4 8h11.2M2.4 12h11.2"/></svg><span>전체 라운지</span></button>
+    <div class="lounge-scroll">
+      <a class="lounge-pill active" href="../"><span>전체 홈</span></a>
+      <a class="lounge-pill" href="../g/infant/"><span>영유아 성장 (0~6세)</span><span class="lp-cnt">5</span></a><a class="lounge-pill" href="../g/elem/"><span>초등 성장 (7~12세)</span><span class="lp-cnt">9</span></a><a class="lounge-pill" href="../g/teen/"><span>청소년 성장 (13~18세)</span><span class="lp-cnt">3</span></a><a class="lounge-pill" href="../g/youth/"><span>청소년 마음 라운지</span><span class="lp-cnt">2</span></a><a class="lounge-pill" href="../g/single-grand/"><span>한부모·조손 가정 지원</span><span class="lp-cnt">2</span></a><a class="lounge-pill" href="../g/remarry-multi/"><span>재혼·다문화·위탁 가정</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/adhd-slow/"><span>아이 기질·느린 배움 이해</span><span class="lp-cnt">3</span></a><a class="lounge-pill" href="../g/burnout/"><span>보호자 마음 쉼표·자기돌봄</span><span class="lp-cnt">2</span></a><a class="lounge-pill" href="../g/couple/"><span>부부 공동양육·대화</span><span class="lp-cnt">2</span></a><a class="lounge-pill" href="../g/daegu-date/"><span>대구 가족·부부 산책 코스</span><span class="lp-cnt">2</span></a><a class="lounge-pill" href="../g/daegu-trip/"><span>대구 가족나들이·계절 축제</span><span class="lp-cnt">53</span></a><a class="lounge-pill" href="../g/welfare/"><span>대구 공적 복지자원 안내</span><span class="lp-cnt">716</span></a><a class="lounge-pill" href="../g/snack/"><span>한눈에 대화 카드</span><span class="lp-cnt">106</span></a><a class="lounge-pill" href="../g/bingo/"><span>주말 가족 미션·빙고</span><span class="lp-cnt">12</span></a><a class="lounge-pill" href="../g/test/"><span>우리 집 마음 온도 점검</span><span class="lp-cnt">3</span></a>
+    </div>
+  </div>
+</nav>
+<div class="lounge-drawer" id="lounge-drawer">
+  <div class="container">
+    <div class="lounge-groups-grid"><div class="lounge-group-col"><h4>성장 단계별 양육</h4><ul class="lounge-group-list"><li><a href="../g/infant/"><span>영유아 성장 (0~6세)</span><span style="font-size:11.5px;color:var(--ink-muted);">5</span></a></li><li><a href="../g/elem/"><span>초등 성장 (7~12세)</span><span style="font-size:11.5px;color:var(--ink-muted);">9</span></a></li><li><a href="../g/teen/"><span>청소년 성장 (13~18세)</span><span style="font-size:11.5px;color:var(--ink-muted);">3</span></a></li><li><a href="../g/youth/"><span>청소년 마음 라운지</span><span style="font-size:11.5px;color:var(--ink-muted);">2</span></a></li></ul></div><div class="lounge-group-col"><h4>가정별 맞춤 돌봄</h4><ul class="lounge-group-list"><li><a href="../g/single-grand/"><span>한부모·조손 가정 지원</span><span style="font-size:11.5px;color:var(--ink-muted);">2</span></a></li><li><a href="../g/remarry-multi/"><span>재혼·다문화·위탁 가정</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li><li><a href="../g/adhd-slow/"><span>아이 기질·느린 배움 이해</span><span style="font-size:11.5px;color:var(--ink-muted);">3</span></a></li><li><a href="../g/burnout/"><span>보호자 마음 쉼표·자기돌봄</span><span style="font-size:11.5px;color:var(--ink-muted);">2</span></a></li></ul></div><div class="lounge-group-col"><h4>부부·가족 소통</h4><ul class="lounge-group-list"><li><a href="../g/couple/"><span>부부 공동양육·대화</span><span style="font-size:11.5px;color:var(--ink-muted);">2</span></a></li><li><a href="../g/daegu-date/"><span>대구 가족·부부 산책 코스</span><span style="font-size:11.5px;color:var(--ink-muted);">2</span></a></li></ul></div><div class="lounge-group-col"><h4>대구 지역생활·복지</h4><ul class="lounge-group-list"><li><a href="../g/daegu-trip/"><span>대구 가족나들이·계절 축제</span><span style="font-size:11.5px;color:var(--ink-muted);">53</span></a></li><li><a href="../g/welfare/"><span>대구 공적 복지자원 안내</span><span style="font-size:11.5px;color:var(--ink-muted);">716</span></a></li></ul></div><div class="lounge-group-col"><h4>함께하는 참여·점검</h4><ul class="lounge-group-list"><li><a href="../g/snack/"><span>한눈에 대화 카드</span><span style="font-size:11.5px;color:var(--ink-muted);">106</span></a></li><li><a href="../g/bingo/"><span>주말 가족 미션·빙고</span><span style="font-size:11.5px;color:var(--ink-muted);">12</span></a></li><li><a href="../g/test/"><span>우리 집 마음 온도 점검</span><span style="font-size:11.5px;color:var(--ink-muted);">3</span></a></li></ul></div></div>
+  </div>
+</div>
+<main class="page-main">
+  <div class="container">
+    <section class="lounge-banner">
+      <div>
+        <div class="lounge-banner-cat">맞춤 탐색 도구</div>
+        <h1>3초 내 맞춤 찾기</h1>
+        <p>자녀 연령·가족 형태·관심 주제·지역을 고르면 우리 집에 꼭 맞는 가이드와 대구 공적 돌봄 자원을 바로 정리해 드려요.</p>
+      </div>
+    </section>
+    <div id="finder-root"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+      <div>
+        <strong style="font-size:16px;">따뜻한 마음 도움기관</strong>
+        <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">혼자 고민하지 않으셔도 괜찮아요. 언제든 편하게 문을 두드릴 수 있는 공적 안내 창구예요.</p>
+      </div>
+      <button type="button" class="btn-pill" data-open-suggest><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="3.4" width="12" height="9.2" rx="1.6"/><path d="M2.4 4.6 8 9l5.6-4.4"/></svg><span>다뤄주었으면 하는 주제 제안</span></button>
+    </div>
+    <div class="footer-help-grid">
+    <div class="footer-help-card">
+      <h4>보건복지상담센터</h4>
+      <p>양육·돌봄·생활지원 공적 자원 안내</p>
+      <a class="tel-btn" href="tel:129"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>129</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>가족센터 대표전화</h4>
+      <p>수성구·군위군가족센터 부모교육·가족상담·온가족보듬사업</p>
+      <a class="tel-btn" href="tel:15779337"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1577-9337</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>청소년전화 1388</h4>
+      <p>청소년·보호자 24시간 무료 마음 상담</p>
+      <a class="tel-btn" href="tel:1388"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1388</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>대구광역시아동보호전문기관</h4>
+      <p>가정 내 어려움이 있을 때 담당 상담원에게 편하게 연락해 주세요.</p>
+      <span style="font-size:12.5px;font-weight:700;color:var(--accent);">담당 상담원 안내 채널</span>
+    </div></div>
+    <div class="footer-bottom">
+      <div>
+        <span class="footer-publisher">발행: 대구광역시아동보호전문기관</span> · 긍정양육 매거진 마음결
+        <div style="margin-top:4px;">대구 가정과 아이의 따뜻한 일상을 함께합니다</div>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="../finder/">내 맞춤 찾기</a>
+        <a href="../g/welfare/">대구 공적 복지자원</a>
+        <a href="../g/snack/">한눈에 대화 카드</a>
+        <a href="../g/test/">우리 집 마음 온도 점검</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- 통합 검색 모달 -->
+<div class="modal-backdrop" id="modal-search" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-search-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-search-title">통합 검색</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <input type="search" id="global-search-input" class="text-input" style="width:100%;" placeholder="검색어를 입력해 주세요 (예: 감정, 스마트폰, 수성구, 돌봄, 빛예술제)">
+    <div class="search-results-area" id="global-search-results">
+      <p style="color:var(--ink-muted);font-size:13.5px;margin:0;">아티클 18편, 한눈에 대화 카드, 대구 공적 복지자원 716건, 지역행사 53건을 한 번에 찾아보세요.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 북마크함 모달 -->
+<div class="modal-backdrop" id="modal-bookmarks" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-bm-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-bm-title">내 북마크함</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <div id="bookmark-modal-body"></div>
+  </div>
+</div>
+
+<!-- 다뤄주었으면 하는 주제 제안 모달 (비공개) -->
+<div class="modal-backdrop" id="modal-suggest" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-suggest-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-suggest-title">다뤄주었으면 하는 주제 제안</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <p style="margin:0 0 14px;font-size:13.5px;color:var(--ink-secondary);">다음 호에서 보고 싶은 양육·대화·대구 지역정보 주제를 편하게 제안해 주세요. 제안 내용은 외부에 공개되지 않으며, 개인정보(실명·연락처·주소)는 적지 말아 주세요.</p>
+    <div id="suggest-msg" class="form-msg" role="alert"></div>
+    <form id="suggest-form">
+      <div class="form-field">
+        <label for="suggest-category">관심 분야</label>
+        <select id="suggest-category">
+          <option value="성장 단계별 양육">성장 단계별 양육</option>
+          <option value="가정별 맞춤 돌봄">가정별 맞춤 돌봄</option>
+          <option value="부부·가족 소통">부부·가족 소통</option>
+          <option value="대구 지역생활·복지">대구 지역생활·복지</option>
+          <option value="함께하는 참여·점검">함께하는 참여·점검</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="suggest-text">제안할 주제 (150자 이내)</label>
+        <textarea id="suggest-text" rows="3" maxlength="150" placeholder="예: 초등 아이와 주말에 함께 가기 좋은 대구 무료 도서관이나 체험 공간을 소개해 주세요."></textarea>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn-pill" data-close-modal>닫기</button>
+        <button type="submit" class="btn-pill primary">비공개로 제안 보내기</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 조용한 긴급 도움기관 안내 모달 -->
+<div class="modal-backdrop" id="modal-urgent-help" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-urgent-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-urgent-title">지금 바로 도움을 받으실 수 있어요</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <p style="margin:0 0 12px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">주제 제안함은 일반 편집 기획용으로 운영되어 실시간 응답이 어렵습니다. 지금 가정이나 아이의 안전이 걱정되시거나 즉각적인 상담이 필요하시다면 아래 공적 도움기관으로 바로 연락해 주세요.</p>
+    <div class="urgent-help-list">
+      <div class="urgent-help-item">
+        <div><strong>긴급 안전 보호 (경찰청)</strong><div style="font-size:12.5px;color:var(--ink-muted);">24시간 즉시 연결</div></div>
+        <a class="tel-btn" href="tel:112"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>112</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>보건복지상담센터</strong><div style="font-size:12.5px;color:var(--ink-muted);">긴급 돌봄·복지 상담</div></div>
+        <a class="tel-btn" href="tel:129"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>129</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>청소년전화 1388</strong><div style="font-size:12.5px;color:var(--ink-muted);">청소년·보호자 24시간 무료 상담</div></div>
+        <a class="tel-btn" href="tel:1388"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1388</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>대구광역시아동보호전문기관</strong><div style="font-size:12.5px;color:var(--ink-muted);">담당 상담원에게 언제든 편하게 연락해 주세요</div></div>
+        <span style="font-size:12.5px;font-weight:700;color:var(--accent);">공식 기관</span>
+      </div>
+    </div>
+    <div style="text-align:right;">
+      <button type="button" class="btn-pill primary" data-close-modal>확인했어요</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/api_adapter.js"></script>
+<script src="../assets/js/portal.js"></script>
+</body>
+</html>

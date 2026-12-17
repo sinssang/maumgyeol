@@ -1,0 +1,2621 @@
+{
+  "generatedAt": "2026-12-17T15:40:27+09:00",
+  "publisher": "대구광역시아동보호전문기관",
+  "siteTitle": "마음결",
+  "fullTitle": "긍정양육 매거진 마음결",
+  "lounges": [
+    {
+      "slug": "infant",
+      "group": "age",
+      "name": "영유아 성장 (0~6세)",
+      "desc": "말이 서툰 영유아의 마음을 읽고 따뜻한 일상을 만드는 양육 가이드"
+    },
+    {
+      "slug": "elem",
+      "group": "age",
+      "name": "초등 성장 (7~12세)",
+      "desc": "스스로 약속을 지키고 감정을 표현하도록 돕는 초등 양육 가이드"
+    },
+    {
+      "slug": "teen",
+      "group": "age",
+      "name": "청소년 성장 (13~18세)",
+      "desc": "사춘기 자녀의 자율성을 존중하며 마음을 잇는 보호자 소통 가이드"
+    },
+    {
+      "slug": "youth",
+      "group": "age",
+      "name": "청소년 마음 라운지",
+      "desc": "청소년이 스스로 마음을 돌보고 숨을 고를 수 있는 따뜻한 공간"
+    },
+    {
+      "slug": "single-grand",
+      "group": "care",
+      "name": "한부모·조손 가정 지원",
+      "desc": "혼자 또는 조부모님이 아이를 키우며 도움을 나눌 수 있는 가이드와 돌봄 자원"
+    },
+    {
+      "slug": "remarry-multi",
+      "group": "care",
+      "name": "재혼·다문화·위탁 가정",
+      "desc": "다양한 가족 형태가 서로의 속도를 존중하며 함께 어우러지는 양육 안내"
+    },
+    {
+      "slug": "adhd-slow",
+      "group": "care",
+      "name": "아이 기질·느린 배움 이해",
+      "desc": "아이마다 다른 감각과 속도를 이해하고 일상 루틴을 세우는 안내"
+    },
+    {
+      "slug": "burnout",
+      "group": "care",
+      "name": "보호자 마음 쉼표·자기돌봄",
+      "desc": "지친 하루를 잠시 내려놓고 보호자의 마음을 먼저 돌보는 회복 가이드"
+    },
+    {
+      "slug": "couple",
+      "group": "family",
+      "name": "부부 공동양육·대화",
+      "desc": "아이 앞에서 서로 존중하는 부부 대화와 공동양육 약속",
+      "coupleOnly": true
+    },
+    {
+      "slug": "daegu-date",
+      "group": "family",
+      "name": "대구 가족·부부 산책 코스",
+      "desc": "수성못·앞산·동촌유원지에서 함께 걸으며 대화를 나누는 대구 산책 코스",
+      "coupleOnly": true
+    },
+    {
+      "slug": "daegu-trip",
+      "group": "daegu",
+      "name": "대구 가족나들이·계절 축제",
+      "desc": "계절마다 아이와 가볍게 떠나기 좋은 대구 축제·실내 체험·도서관 안내",
+      "special": "events"
+    },
+    {
+      "slug": "welfare",
+      "group": "daegu",
+      "name": "대구 공적 복지자원 안내",
+      "desc": "수성구·군위군·대구전역 공적 복지자원 716건과 지역행사 53건 통합 안내",
+      "special": "welfare"
+    },
+    {
+      "slug": "snack",
+      "group": "play",
+      "name": "한눈에 대화 카드",
+      "desc": "바쁜 일상 속 10초 만에 보고 바로 써보는 말 바꾸기·실천 팁 카드 모음",
+      "special": "snack"
+    },
+    {
+      "slug": "bingo",
+      "group": "play",
+      "name": "주말 가족 미션·빙고",
+      "desc": "주말 1~2시간 가족이 함께 웃으며 채워 보는 인터랙티브 3×3 빙고와 미션",
+      "special": "bingo"
+    },
+    {
+      "slug": "test",
+      "group": "play",
+      "name": "우리 집 마음 온도 점검",
+      "desc": "부담 없이 우리 집의 마음 온도를 살펴보고 맞춤 가이드를 추천받는 3종 점검",
+      "special": "test"
+    }
+  ],
+  "articles": [
+    {
+      "order": 1,
+      "slug": "01",
+      "format": "full",
+      "displayTitle": "아이의 마음을 여는 감정 읽기 3단계",
+      "displaySubtitle": "행동을 바로잡기 전에 마음을 먼저 알아채 주는 대화법",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-10-27",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "infant",
+        "elem"
+      ],
+      "primaryLounge": "infant",
+      "primaryLoungeName": "영유아 성장 (0~6세)",
+      "coverImg": "assets/ill/art_01.jpg",
+      "hasPoster": true,
+      "hasWorkbook": false,
+      "tags": [
+        "#감정읽기",
+        "#따뜻한대화",
+        "#초등양육"
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "02",
+      "format": "full",
+      "displayTitle": "아이마다 다른 속도와 감각: 기질의 이해",
+      "displaySubtitle": "틀린 것이 아니라 저마다 반응하는 방식이 다를 뿐이에요",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-10-27",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "infant",
+        "elem",
+        "adhd-slow"
+      ],
+      "primaryLounge": "adhd-slow",
+      "primaryLoungeName": "아이 기질·느린 배움 이해",
+      "coverImg": "assets/ill/art_02.jpg",
+      "hasPoster": true,
+      "hasWorkbook": false,
+      "tags": [
+        "#아이기질",
+        "#느린배움",
+        "#속도존중"
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "03",
+      "format": "full",
+      "displayTitle": "마음을 편안하게 하는 우리 집 작은 루틴",
+      "displaySubtitle": "예측 가능한 하루가 아이와 보호자 모두에게 안도감을 주어요",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-10-27",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "infant",
+        "elem",
+        "adhd-slow",
+        "remarry-multi"
+      ],
+      "primaryLounge": "elem",
+      "primaryLoungeName": "초등 성장 (7~12세)",
+      "coverImg": "assets/ill/art_03.jpg",
+      "hasPoster": true,
+      "hasWorkbook": false,
+      "tags": [
+        "#일상루틴",
+        "#안정감",
+        "#저녁약속"
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "04_v2",
+      "format": "full",
+      "displayTitle": "어른들 말이 답답하게 느껴질 때",
+      "displaySubtitle": "서로 부딪히지 않고 내 마음을 지키는 작은 방법들",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "targetAgeShort": "청소년",
+      "season": "all",
+      "publishedAt": "2026-12-02",
+      "ageCodes": [
+        "AG-03"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "youth"
+      ],
+      "primaryLounge": "youth",
+      "primaryLoungeName": "청소년 마음 라운지",
+      "coverImg": "assets/ill/art_04_v2.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#청소년마음",
+        "#잠시멈춤",
+        "#1388"
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "05",
+      "format": "full",
+      "displayTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "displaySubtitle": "말이 서툰 영유아의 울음과 몸짓을 따뜻하게 읽어주는 방법",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "targetAgeShort": "영유아",
+      "season": "all",
+      "publishedAt": "2026-12-02",
+      "ageCodes": [
+        "AG-01"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "infant"
+      ],
+      "primaryLounge": "infant",
+      "primaryLoungeName": "영유아 성장 (0~6세)",
+      "coverImg": "assets/ill/art_05.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#영유아",
+        "#떼쓰기공감",
+        "#마음읽기"
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "06",
+      "format": "full",
+      "displayTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "displaySubtitle": "스스로 서려는 마음은 응원하고, 안전의 약속은 함께 지키는 대화법",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "targetAgeShort": "청소년",
+      "season": "all",
+      "publishedAt": "2026-12-02",
+      "ageCodes": [
+        "AG-03"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "teen"
+      ],
+      "primaryLounge": "teen",
+      "primaryLoungeName": "청소년 성장 (13~18세)",
+      "coverImg": "assets/ill/art_06.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#사춘기",
+        "#자율성존중",
+        "#건강한경계"
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "07",
+      "format": "full",
+      "displayTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "displaySubtitle": "빼앗는 실랑이 대신, 아이와 스스로 지키는 사용 습관 만들기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-12-02",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "elem"
+      ],
+      "primaryLounge": "elem",
+      "primaryLoungeName": "초등 성장 (7~12세)",
+      "coverImg": "assets/ill/art_07.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#스마트폰약속",
+        "#가족규칙",
+        "#초등양육"
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "08",
+      "format": "full",
+      "displayTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "displaySubtitle": "욱하는 순간에 나도, 관계도 다치지 않도록 숨 고르는 방법",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "targetAgeShort": "청소년",
+      "season": "all",
+      "publishedAt": "2026-12-02",
+      "ageCodes": [
+        "AG-03"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "youth"
+      ],
+      "primaryLounge": "youth",
+      "primaryLoungeName": "청소년 마음 라운지",
+      "coverImg": "assets/ill/art_08.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#청소년마음",
+        "#감정다스리기",
+        "#호흡휴식"
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "09",
+      "format": "full",
+      "displayTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "displaySubtitle": "수성구·군위군·대구 가정이 바로 이용할 수 있는 공식 복지·돌봄·상담 안내",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "targetAgeShort": "전연령",
+      "season": "all",
+      "publishedAt": "2026-12-05",
+      "ageCodes": [
+        "AG-04"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "welfare",
+        "single-grand",
+        "remarry-multi",
+        "elem"
+      ],
+      "primaryLounge": "welfare",
+      "primaryLoungeName": "대구 공적 복지자원 안내",
+      "coverImg": "assets/ill/art_09.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#대구복지자원",
+        "#돌봄지원",
+        "#가족센터"
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "10",
+      "format": "full",
+      "displayTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "displaySubtitle": "의견이 달라도 서로를 지지하고 차분히 조율하는 대화법",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-12-05",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "lounges": [
+        "couple",
+        "daegu-date"
+      ],
+      "primaryLounge": "couple",
+      "primaryLoungeName": "부부 공동양육·대화",
+      "coverImg": "assets/ill/art_10.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#부부소통",
+        "#공동양육",
+        "#대구산책"
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "11",
+      "format": "full",
+      "displayTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "displaySubtitle": "감정이 격해지는 순간, 숨 고르기와 존중하는 규칙 안내 3단계",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-12-09",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "burnout",
+        "elem"
+      ],
+      "primaryLounge": "burnout",
+      "primaryLoungeName": "보호자 마음 쉼표·자기돌봄",
+      "coverImg": "assets/ill/art_11.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#마음쉼표",
+        "#존중규칙",
+        "#차분한대화"
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "12",
+      "format": "full",
+      "displayTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "displaySubtitle": "수성구·군위군·대구전역 겨울 축제·실내 체험·육아 공간 안내",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "targetAgeShort": "전연령",
+      "season": "winter",
+      "publishedAt": "2026-12-09",
+      "ageCodes": [
+        "AG-04"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "daegu-trip",
+        "elem"
+      ],
+      "primaryLounge": "daegu-trip",
+      "primaryLoungeName": "대구 가족나들이·계절 축제",
+      "coverImg": "assets/ill/art_12.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#대구겨울축제",
+        "#가족나들이",
+        "#수성빛예술제"
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "13",
+      "format": "full",
+      "displayTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "displaySubtitle": "한부모·조손·맞벌이 보호자를 위한 일상 마음 충전과 공적 돌봄 안내",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-12-16",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "single-grand",
+        "burnout",
+        "remarry-multi"
+      ],
+      "primaryLounge": "single-grand",
+      "primaryLoungeName": "한부모·조손 가정 지원",
+      "coverImg": "assets/ill/art_13.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#보호자쉼표",
+        "#한부모조손",
+        "#자기돌봄"
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "14",
+      "format": "full",
+      "displayTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "displaySubtitle": "거친 말투 너머의 마음을 읽고 대화의 문을 여는 법",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "targetAgeShort": "청소년",
+      "season": "all",
+      "publishedAt": "2026-12-16",
+      "ageCodes": [
+        "AG-03"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "teen"
+      ],
+      "primaryLounge": "teen",
+      "primaryLoungeName": "청소년 성장 (13~18세)",
+      "coverImg": "assets/ill/art_14.jpg",
+      "hasPoster": true,
+      "hasWorkbook": true,
+      "tags": [
+        "#사춘기소통",
+        "#감정읽기",
+        "#청소년보호자"
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "L01",
+      "format": "lite",
+      "badge": "가정별 맞춤 돌봄",
+      "displayTitle": "서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드",
+      "displaySubtitle": "다른 생활 습관과 언어·배경을 존중하며 편안하게 어우러지는 일상 대화와 대구 공적 지원 안내",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "targetAgeShort": "전연령",
+      "season": "all",
+      "publishedAt": "2026-12-17",
+      "ageCodes": [
+        "AG-04"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "remarry-multi",
+        "welfare"
+      ],
+      "primaryLounge": "remarry-multi",
+      "primaryLoungeName": "재혼·다문화·위탁 가정",
+      "coverImg": "assets/ill/art_L01.jpg",
+      "hasPoster": false,
+      "hasWorkbook": false,
+      "tags": [
+        "#재혼가정",
+        "#다문화가정",
+        "#위탁가정",
+        "#가족센터"
+      ]
+    },
+    {
+      "order": 16,
+      "slug": "L02",
+      "format": "lite",
+      "badge": "아이 기질·배움 이해",
+      "displayTitle": "천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드",
+      "displaySubtitle": "시각 일정표·짧은 단계 안내·구체적 격려 대화와 대구 발달·학습 공적 지원 창구",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "targetAgeShort": "초등",
+      "season": "all",
+      "publishedAt": "2026-12-17",
+      "ageCodes": [
+        "AG-02"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "adhd-slow",
+        "elem"
+      ],
+      "primaryLounge": "adhd-slow",
+      "primaryLoungeName": "아이 기질·느린 배움 이해",
+      "coverImg": "assets/ill/art_L02.jpg",
+      "hasPoster": false,
+      "hasWorkbook": false,
+      "tags": [
+        "#느린배움",
+        "#시각일정표",
+        "#단계별안내",
+        "#발달학습지원"
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "L03",
+      "format": "lite",
+      "badge": "대구 산책·소통",
+      "displayTitle": "나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 & 대화 질문 4선",
+      "displaySubtitle": "수성못 둘레길·앞산 빨래터공원과 하늘다리에서 두 보호자가 부담 없이 대화를 여는 주말 산책 안내",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "targetAgeShort": "전연령",
+      "season": "all",
+      "publishedAt": "2026-12-17",
+      "ageCodes": [
+        "AG-04"
+      ],
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "lounges": [
+        "daegu-date",
+        "couple"
+      ],
+      "primaryLounge": "daegu-date",
+      "primaryLoungeName": "대구 가족·부부 산책 코스",
+      "coverImg": "assets/ill/art_L03.jpg",
+      "hasPoster": false,
+      "hasWorkbook": false,
+      "tags": [
+        "#대구산책코스",
+        "#부부대화",
+        "#수성못",
+        "#앞산카페거리"
+      ]
+    },
+    {
+      "order": 18,
+      "slug": "L04",
+      "format": "lite",
+      "badge": "따뜻한 소통법",
+      "displayTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "displaySubtitle": "마음을 여는 말투 · 감정 소모를 줄이는 말투 · 아이 자존감을 세우는 말투와 상황별 대화 6선",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "targetAgeShort": "전연령",
+      "season": "all",
+      "publishedAt": "2026-12-17",
+      "ageCodes": [
+        "AG-04"
+      ],
+      "familyBlock": [],
+      "lounges": [
+        "infant",
+        "elem",
+        "teen"
+      ],
+      "primaryLounge": "elem",
+      "primaryLoungeName": "초등 성장 (7~12세)",
+      "coverImg": "assets/ill/art_L04.jpg",
+      "hasPoster": false,
+      "hasWorkbook": false,
+      "tags": [
+        "#따뜻한말투",
+        "#가족소통",
+        "#아이자존감",
+        "#대화바꾸기"
+      ]
+    }
+  ],
+  "dialogueCards": [
+    {
+      "id": "04_v2_d1",
+      "kind": "compare",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "학교에서 지쳐 돌아오자마자 공부·정리 잔소리를 들었을 때",
+      "pause": "아, 좀 그만해요! 나도 알아서 한다고요!",
+      "pauseNote": "목소리가 커지면 어른도 감정이 올라와 잔소리가 더 길어지기 쉬워요.",
+      "warm": "오늘 좀 많이 피곤해요. 30분만 쉬고 나서 정리할게요.",
+      "warmNote": "내 상태와 계획이 함께 전해져 불필요한 충돌을 줄이는 데 도움이 될 수 있어요."
+    },
+    {
+      "id": "04_v2_d2",
+      "kind": "compare",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "어른이 다른 사람과 비교하는 말을 했을 때",
+      "pause": "그럼 그 사람이랑 같이 살지 왜 나한테 그래요?",
+      "pauseNote": "서로 상처 주는 말만 남고 진짜 서운한 마음은 전해지지 않아요.",
+      "warm": "비교해서 들으면 더 의욕이 떨어져요. 제 방식대로 해볼 시간을 주세요.",
+      "warmNote": "내 감정을 솔직히 전하면서도 스스로를 지킬 수 있어요."
+    },
+    {
+      "id": "04_v2_d3",
+      "kind": "compare",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "억울한 오해를 받아 가슴이 꽉 막힐 때",
+      "pause": "(문을 세게 닫고 아무 말도 안 한 채 버티기)",
+      "pauseNote": "오해가 풀리지 않은 채 집 안 공기가 더 무거워질 수 있어요.",
+      "warm": "지금은 마음이 너무 답답해서 말하기 어려워요. 진정되면 설명할게요.",
+      "warmNote": "대화를 끊는 대신 잠시 멈춘다는 신호를 주어 내 마음을 보호할 수 있어요."
+    },
+    {
+      "id": "04_v2_d4",
+      "kind": "compare",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "어른의 걱정 섞인 말투가 잔소리처럼 들릴 때",
+      "pause": "어차피 내 말은 듣지도 않잖아요.",
+      "pauseNote": "대화의 문이 닫히고 혼자 더 외롭고 답답해질 수 있어요.",
+      "warm": "걱정하시는 건 알겠어요. 그래도 제 생각도 한 번만 들어주시면 좋겠어요.",
+      "warmNote": "상대의 의도를 가볍게 인정하면 내 이야기를 꺼낼 공간이 열리기 쉬워요."
+    },
+    {
+      "id": "04_v2_t1",
+      "kind": "tip",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "좋아하는 노래 1곡",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "이어폰을 끼고 3~4분 동안 내 호흡에만 집중해 보세요.",
+      "warmNote": "차분한 플레이리스트"
+    },
+    {
+      "id": "04_v2_t2",
+      "kind": "tip",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "시원한 물 한 잔",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "천천히 물을 마시면 긴장된 목과 가슴이 풀릴 수 있어요.",
+      "warmNote": "3모금 천천히 마시기"
+    },
+    {
+      "id": "04_v2_t3",
+      "kind": "tip",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "메모장 3줄 적기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "답답한 기분을 단어 몇 개로 적어 두면 머리가 가벼워져요.",
+      "warmNote": "지금 기분·이유·바라는 점"
+    },
+    {
+      "id": "04_v2_t4",
+      "kind": "tip",
+      "articleSlug": "04_v2",
+      "articleTitle": "어른들 말이 답답하게 느껴질 때",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "창문 열고 바람 쐬기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "잠깐 바깥 공기를 마시며 시선을 멀리 두어 보세요.",
+      "warmNote": "깊게 숨 들이마시기"
+    },
+    {
+      "id": "05_d1",
+      "kind": "compare",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "놀이터나 외출 장소에서 집에 가기 싫어 바닥에 주저앉았을 때",
+      "pause": "뚝! 창피하게 왜 여기서 이래? 말 안 들으면 두고 간다!",
+      "pauseNote": "아이는 버려질까 봐 불안이 커져 울음이 더 거세지기 쉬워요.",
+      "warm": "더 놀고 싶어서 속상했구나. 한 번만 더 타고 걸어갈까, 안겨서 갈까?",
+      "warmNote": "마음을 알아준 뒤 작은 선택지를 주면 전환이 한결 부드러워질 수 있어요."
+    },
+    {
+      "id": "05_d2",
+      "kind": "compare",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "장난감이나 간식을 당장 사 달라고 울며 떼쓸 때",
+      "pause": "도대체 몇 번을 말해! 맨날 이러면 다음엔 아예 안 데려온다!",
+      "pauseNote": "어른의 큰 소리에 아이가 놀라 감정이 더 격해질 수 있어요.",
+      "warm": "저게 정말 갖고 싶었구나. 오늘은 구경만 하는 날이라 아쉽지? 사진 찍어 둘까?",
+      "warmNote": "욕구를 인정하되 안 되는 선은 차분히 유지할 수 있어요."
+    },
+    {
+      "id": "05_d3",
+      "kind": "compare",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "옷 입기나 양치처럼 매일 하는 일에서 싫다고 몸을 뒤척일 때",
+      "pause": "빨리 안 입어? 늦었단 말이야, 정말 답답하네!",
+      "pauseNote": "재촉이 커질수록 아이도 긴장해 더 강하게 버티기 쉬워요.",
+      "warm": "지금 하던 놀이 멈추기 싫었구나. 파란 옷 입을까, 노란 옷 입을까?",
+      "warmNote": "작은 주도권을 주면 아이가 스스로 협조할 힘이 생길 수 있어요."
+    },
+    {
+      "id": "05_d4",
+      "kind": "compare",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "속상한 마음에 물건을 던지거나 손을 올리려 할 때",
+      "pause": "너 왜 자꾸 나쁜 짓 해! 못된 애네!",
+      "pauseNote": "아이가 '나는 나쁜 아이'라는 수치심을 느껴 더 위축되거나 공격적이 될 수 있어요.",
+      "warm": "많이 화가 났구나. 그래도 던지면 다쳐서 손은 멈추자. 쿠션을 꾹 눌러 볼까?",
+      "warmNote": "감정은 수용하되 안전 규칙과 대안 행동을 분명히 배울 수 있어요."
+    },
+    {
+      "id": "05_t1",
+      "kind": "tip",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "눈높이 맞추기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "서서 내려다보기보다 무릎을 굽혀 시선을 맞춰 보세요.",
+      "warmNote": "부드러운 표정"
+    },
+    {
+      "id": "05_t2",
+      "kind": "tip",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "짧게 말하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "울 때는 5~7단어 이내의 짧은 문장이 잘 들려요.",
+      "warmNote": "\"많이 속상했구나\""
+    },
+    {
+      "id": "05_t3",
+      "kind": "tip",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "기다려 주기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "감정이 가라앉는 데는 몇 분의 시간이 필요해요.",
+      "warmNote": "3초 숨 고르기"
+    },
+    {
+      "id": "05_t4",
+      "kind": "tip",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "한계는 차분히",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "마음은 받아주되 때리기·던지기는 부드럽게 멈춰요.",
+      "warmNote": "\"화는 나도 손은 멈춰\""
+    },
+    {
+      "id": "05_t5",
+      "kind": "tip",
+      "articleSlug": "05",
+      "articleTitle": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+      "target": "보호자",
+      "targetAge": "영유아(0~6세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "진정 후 칭찬",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "울음을 그친 작은 노력을 따뜻하게 안아 주세요.",
+      "warmNote": "\"스스로 진정했네\""
+    },
+    {
+      "id": "06_d1",
+      "kind": "compare",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "자녀가 자신의 계획이나 선택을 이야기할 때",
+      "pause": "그건 네가 잘못 생각한 거야. 어른 말대로 해.",
+      "pauseNote": "판단을 바로 부정하면 자녀는 대화를 닫고 속마음을 숨기기 쉬워요.",
+      "warm": "네 생각을 들려줘서 고마워. 그렇게 생각한 이유도 궁금해.",
+      "warmNote": "안전하게 생각을 말할 수 있다는 신뢰가 생겨 대화가 이어집니다."
+    },
+    {
+      "id": "06_d2",
+      "kind": "compare",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "귀가 시간이나 외출 약속을 정해야 할 때",
+      "pause": "몇 시까지 무조건 들어와! 안 지키면 다음엔 외출 금지야.",
+      "pauseNote": "일방적 통제는 반발심을 키우고 연락을 피하게 만들 수 있어요.",
+      "warm": "네 안전이 제일 소중해. 몇 시쯤 들어오고, 늦으면 어떻게 연락할까?",
+      "warmNote": "안전의 이유를 함께 나누면 스스로 약속을 지키려는 책임감이 커져요."
+    },
+    {
+      "id": "06_d3",
+      "kind": "compare",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "결과가 기대에 못 미치거나 실수했을 때",
+      "pause": "내가 말했잖아! 왜 그렇게밖에 못 하니?",
+      "pauseNote": "비난과 추궁은 자존감을 낮추고 도움을 요청하기 어렵게 만들어요.",
+      "warm": "고민해서 해본 선택이구나. 이번 경험에서 다음엔 뭘 바꿔 볼까?",
+      "warmNote": "실수해도 괜찮다는 안전감 속에서 스스로 해결하는 힘이 자라요."
+    },
+    {
+      "id": "06_d4",
+      "kind": "compare",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "자녀가 개인 공간(방·책상·휴대전화 등)에서 혼자 있고 싶어 할 때",
+      "pause": "방문을 왜 맨날 닫아 놓아? 숨기는 거라도 있어?",
+      "pauseNote": "의심받는 느낌이 들면 거리감이 더 커질 수 있어요.",
+      "warm": "잠깐 쉬고 싶구나. 저녁 먹을 때쯤 괜찮으면 잠깐 얼굴 보자.",
+      "warmNote": "작은 사생활을 존중받으면 자녀가 먼저 다가올 여유가 생겨요."
+    },
+    {
+      "id": "06_t1",
+      "kind": "tip",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "끝까지 들어주기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "말을 중간에 끊지 않고 자녀의 생각을 끝까지 들어 보세요.",
+      "warmNote": "고개 끄덕이며 경청"
+    },
+    {
+      "id": "06_t2",
+      "kind": "tip",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "마음 인정하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "평가나 비교보다 지금 느끼는 감정을 있는 그대로 인정해 주세요.",
+      "warmNote": "\"그럴 수 있겠다\""
+    },
+    {
+      "id": "06_t3",
+      "kind": "tip",
+      "articleSlug": "06",
+      "articleTitle": "사춘기 자녀의 자율성 존중과 건강한 경계",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "지지와 신뢰 전하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "완벽한 결과보다 고민한 과정과 선택을 응원해 주세요.",
+      "warmNote": "\"네 생각을 존중해\""
+    },
+    {
+      "id": "07_d1",
+      "kind": "compare",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "정해진 시간이 다 되어 스마트폰을 그만 보아야 할 때",
+      "pause": "당장 안 꺼?! 맨날 시간 넘기면 앞으로 아예 뺏어 버린다!",
+      "pauseNote": "갑자기 빼앗기면 억울함이 커져 다음에도 몰래 보거나 더 버티기 쉬워요.",
+      "warm": "5분 뒤에 마무리할 시간이야. 지금 보는 편 끝나면 충전 쉼터에 같이 두자.",
+      "warmNote": "예고와 마무리를 존중받으면 스스로 내려놓는 연습이 수월해져요."
+    },
+    {
+      "id": "07_d2",
+      "kind": "compare",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이와 처음 사용 규칙을 정하려고 앉았을 때",
+      "pause": "오늘부터 하루 30분만 봐. 어른이 정했으니까 토 달지 마.",
+      "pauseNote": "내 의견이 빠진 규칙은 지키기보다 피하고 싶은 숙제가 되기 쉬워요.",
+      "warm": "스마트폰 때문에 안 다투고 싶어. 평일·주말에 얼마나 쓰면 좋을지 같이 정해 볼까?",
+      "warmNote": "함께 만든 약속에는 아이도 주인의식을 느끼기 쉬워요."
+    },
+    {
+      "id": "07_d3",
+      "kind": "compare",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "약속 시간을 5분 정도 넘겼을 때",
+      "pause": "거봐, 넌 약속을 못 지키잖아! 이제 절대 못 믿겠어.",
+      "pauseNote": "낙인찍는 말은 아이의 의욕을 꺾고 거짓말을 부를 수 있어요.",
+      "warm": "조금 아쉬워서 넘겼구나. 내일은 알람 울리면 바로 끌 수 있게 5분 전 예고해 줄까?",
+      "warmNote": "비난 대신 방법을 함께 조정하면 습관이 조금씩 자리 잡아요."
+    },
+    {
+      "id": "07_d4",
+      "kind": "compare",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 \"어른도 맨날 보면서 왜 나만 못 보게 해?\"라고 물을 때",
+      "pause": "어른은 일 때문에 보는 거야! 어린애가 어디서 말대꾸야?",
+      "pauseNote": "불공정하다고 느끼면 규칙 자체에 대한 신뢰가 떨어질 수 있어요.",
+      "warm": "맞아, 나도 자꾸 보게 되더라. 밥 먹을 때랑 잠들기 전에는 나도 같이 충전 자리에 둘게.",
+      "warmNote": "어른이 먼저 공정하게 참여하면 아이도 자연스럽게 따라오기 쉬워요."
+    },
+    {
+      "id": "07_t1",
+      "kind": "tip",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "눈에 보이게 붙이기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "말로만 정하기보다 함께 쓴 약속표를 잘 보이는 곳에 두세요.",
+      "warmNote": "냉장고·책상 옆"
+    },
+    {
+      "id": "07_t2",
+      "kind": "tip",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "완벽하지 않아도 OK",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "하루 어겼다고 포기하지 말고 다음 날 다시 시작하면 돼요.",
+      "warmNote": "1주일 뒤 재점검"
+    },
+    {
+      "id": "07_t3",
+      "kind": "tip",
+      "articleSlug": "07",
+      "articleTitle": "다투지 않고 함께 정하는 스마트폰 약속",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "함께 지키는 모델링",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "식사 시간만큼은 어른도 함께 내려놓으면 설득력이 커져요.",
+      "warmNote": "공정한 우리 집 규칙"
+    },
+    {
+      "id": "08_d1",
+      "kind": "compare",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "친구 또는 가족의 말에 갑자기 억울함과 화가 치밀었을 때",
+      "pause": "(소리 지르거나 거친 욕설·비난을 바로 쏟아내기)",
+      "pauseNote": "순간은 시원할 것 같아도 나중에 내가 더 후회하고 오해가 커져요.",
+      "warm": "지금 너무 화가 나서 말이 거칠어질 것 같아요. 10분만 있다 얘기해요.",
+      "warmNote": "내 감정을 솔직히 알리면서도 나중의 후회를 막을 수 있어요."
+    },
+    {
+      "id": "08_d2",
+      "kind": "compare",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "메신저나 문자로 기분 나쁜 이야기를 보았을 때",
+      "pause": "(흥분한 상태로 길게 따지는 답장을 바로 전송하기)",
+      "pauseNote": "기록이 남아 갈등이 길어지고 마음만 더 복잡해질 수 있어요.",
+      "warm": "(메모장에 하고 싶은 말을 먼저 쓰고, 10분 뒤 차분히 고쳐 답장하기)",
+      "warmNote": "감정이 조금 가라앉은 뒤 보내면 훨씬 당당하고 안전하게 전할 수 있어요."
+    },
+    {
+      "id": "08_d3",
+      "kind": "compare",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아무 일도 잘 풀리지 않아 물건을 던지고 싶을 만큼 답답할 때",
+      "pause": "(물건을 부수거나 문을 세게 쾅 닫기)",
+      "pauseNote": "다칠 위험이 있고 주변 분위기가 더 무거워져 마음도 더 불편해져요.",
+      "warm": "(쿠션을 꾹 누르거나 종이를 구겨 버리고, 찬물 한 잔 마시기)",
+      "warmNote": "몸에 쌓인 뜨거운 에너지를 안전하게 흘려보내는 데 도움이 될 수 있어요."
+    },
+    {
+      "id": "08_d4",
+      "kind": "compare",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "조금 진정된 뒤 아까 서운했던 일을 다시 말해야 할 때",
+      "pause": "넌 맨날 그런 식이야! 진짜 짜증 나!",
+      "pauseNote": "상대도 방어적으로 변해 또다시 싸움이 시작되기 쉬워요.",
+      "warm": "아까 그렇게 말했을 때 나는 무시당한 기분이 들어서 많이 속상했어요.",
+      "warmNote": "공격 대신 내 기분을 말하면 상대도 귀 기울일 가능성이 높아져요."
+    },
+    {
+      "id": "08_t1",
+      "kind": "tip",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "시원한 물·세수",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "차가운 온도가 뜨거워진 감정을 식히는 데 도움이 돼요.",
+      "warmNote": "손목·얼굴 시원하게"
+    },
+    {
+      "id": "08_t2",
+      "kind": "tip",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "속마음 메모장",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "입으로 터뜨리기 전에 메모장에 먼저 다 쏟아내 보세요.",
+      "warmNote": "적고 나서 비우기"
+    },
+    {
+      "id": "08_t3",
+      "kind": "tip",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "3분 자리 옮기기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "갈등 자리에서 잠깐 떨어져 걷는 것만으로도 숨이 트여요.",
+      "warmNote": "물 뜨러 가기·환기"
+    },
+    {
+      "id": "08_t4",
+      "kind": "tip",
+      "articleSlug": "08",
+      "articleTitle": "화가 올라올 때 내 마음 안전하게 다스리기",
+      "target": "청소년",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "호흡 10초 카운트",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "손가락을 접으며 10부터 1까지 거꾸로 세어 보세요.",
+      "warmNote": "말하기 전 10초 멈춤"
+    },
+    {
+      "id": "09_d1",
+      "kind": "compare",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "돌봄 공백이나 경제적 어려움이 겹쳐 신청을 망설일 때",
+      "pause": "남들도 다 힘들게 사는데 이런 걸로 도움을 청해도 되나… 그냥 참아야지.",
+      "pauseNote": "혼자 버티다 마음 지침이 깊어지면 보호자와 아이 모두 더 지치기 쉬워요.",
+      "warm": "지금 우리 집은 돌봄과 생활의 숨통이 필요해. 129나 행정복지센터에 먼저 확인해 보자.",
+      "warmNote": "공적 자원을 일찍 연결할수록 일상의 안정과 양육 여유를 되찾기 쉬워져요."
+    },
+    {
+      "id": "09_d2",
+      "kind": "compare",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "자격 기준이 복잡해 보여서 서류 준비 전에 포기하고 싶을 때",
+      "pause": "서류가 너무 복잡하고 우리 집은 조건이 안 될 것 같아서 아예 안 알아볼래요.",
+      "pauseNote": "실제로는 지원 대상인데도 지레짐작으로 소중한 도움을 놓치기 쉬워요.",
+      "warm": "정확한 기준은 읍·면·동 행정복지센터나 담당 상담원에게 물어보고 하나씩 준비해 볼게요.",
+      "warmNote": "담당자와 함께 확인하면 우리 가정에 맞는 제도를 훨씬 수월하게 찾을 수 있어요."
+    },
+    {
+      "id": "09_d3",
+      "kind": "compare",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 방과 후 혼자 있는 시간이 길어 걱정될 때",
+      "pause": "방법이 없으니 그냥 집에서 혼자 스마트폰만 보고 있으라고 해야지.",
+      "pauseNote": "보호자의 불안이 커지고 아이도 외로움과 생활 리듬 흐트러짐을 겪기 쉬워요.",
+      "warm": "정부24 온종일돌봄이나 행정복지센터에서 가까운 다함께돌봄센터·지역아동센터를 알아보자.",
+      "warmNote": "안전한 방과 후 공간이 생기면 보호자와 아이 모두 한결 안심할 수 있어요."
+    },
+    {
+      "id": "09_d4",
+      "kind": "compare",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "보호자 본인의 우울감·양육 깊은 피로이 오래 이어질 때",
+      "pause": "어른이 이 정도도 못 견디면 안 되지. 내 마음은 나중에 챙기자.",
+      "pauseNote": "보호자의 마음이 지칠수록 사소한 일에도 버거움이 커질 수 있어요.",
+      "warm": "요즘 많이 지쳤어. 수성구·군위군 가족센터나 정신건강상담전화(109)에 이야기 나눠 보자.",
+      "warmNote": "보호자가 먼저 숨을 돌리고 지지받을 때 아이도 더 편안한 돌봄을 받을 수 있어요."
+    },
+    {
+      "id": "09_t1",
+      "kind": "tip",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "129 원스톱 문의",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "어떤 제도에 해당할지 헷갈리면 보건복지상담센터 129에 먼저 물어보세요.",
+      "warmNote": "국번 없이 129"
+    },
+    {
+      "id": "09_t2",
+      "kind": "tip",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "복지로·정부24 활용",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "방문이 어려우면 온라인 복지로·정부24에서 모의계산과 신청이 가능해요.",
+      "warmNote": "복지로 앱·누리집"
+    },
+    {
+      "id": "09_t3",
+      "kind": "tip",
+      "articleSlug": "09",
+      "articleTitle": "혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "상담원과 함께 준비",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "서류나 절차가 막막할 땐 담당 상담원에게 편하게 동행·안내를 요청하세요.",
+      "warmNote": "혼자 애쓰지 않기"
+    },
+    {
+      "id": "10_d1",
+      "kind": "compare",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "아이 훈육 방식이 서로 달라 아이 앞에서 의견이 부딪힐 때",
+      "pause": "당신은 왜 애한테 그렇게 엄격해? 애 기죽게 왜 그래!",
+      "pauseNote": "아이가 어른의 갈등에 불안을 느끼고 누구 말을 따라야 할지 혼란스러워해요.",
+      "warm": "지금은 먼저 정리하고, 이따 우리 둘이 아이에게 맞는 방법을 같이 이야기해 보자.",
+      "warmNote": "아이 앞에서 존중을 지키면 아이가 안정감을 느끼고 조율도 차분해져요."
+    },
+    {
+      "id": "10_d2",
+      "kind": "compare",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "돌봄과 집안일이 한쪽으로 몰려 지치고 서운할 때",
+      "pause": "당신은 맨날 나 몰라라 하잖아! 나 혼자 애 키우는 것 같아!",
+      "pauseNote": "비난으로 들리면 상대는 방어적이 되어 다툼이 커지기 쉬워요.",
+      "warm": "요즘 저녁마다 혼자 챙기려니 체력이 많이 달리네. 아이 씻기기만 맡아줄 수 있어?",
+      "warmNote": "내 상태와 구체적 부탁을 전하면 상대가 바로 도울 방법을 알기 쉬워요."
+    },
+    {
+      "id": "10_d3",
+      "kind": "compare",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "대화 중 감정이 격해져 목소리가 커지려 할 때",
+      "pause": "당신 말투가 문제야! 오늘 끝장 볼 때까지 절대 안 끝나!",
+      "pauseNote": "격한 감정이 쌓여 본래 문제보다 서로에게 깊은 상처만 남기기 쉬워요.",
+      "warm": "지금은 나도 마음이 너무 올라와서 상처 줄 것 같아. 20분만 쉬고 다시 얘기하자.",
+      "warmNote": "잠시 숨을 고른 뒤 대화하면 서로의 진심을 훨씬 부드럽게 들을 수 있어요."
+    },
+    {
+      "id": "10_d4",
+      "kind": "compare",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "양육 일정과 피로에 밀려 부부 대화가 줄어들었을 때",
+      "pause": "우린 이제 애 얘기 말고는 할 말도 없네. 말해 봐야 뭐 해.",
+      "pauseNote": "체념과 거리감이 쌓이면 작은 오해도 크게 번지기 쉬워요.",
+      "warm": "요즘 둘 다 애쓰느라 고생 많았지. 이번 주말 30분만 같이 걸으며 커피 한 잔 할까?",
+      "warmNote": "짧은 산책과 안부만으로도 두 사람이 같은 편이라는 마음이 살아나요."
+    },
+    {
+      "id": "10_t1",
+      "kind": "tip",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "다름 인정하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "양육 방식의 차이는 옳고 그름보다 자라온 경험의 차이일 수 있어요.",
+      "warmNote": "\"그럴 수도 있겠네\""
+    },
+    {
+      "id": "10_t2",
+      "kind": "tip",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "고마움 말하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "당연해 보이는 작은 돌봄에도 하루 한 번 고마움을 전해 보세요.",
+      "warmNote": "\"오늘 챙겨줘서 고마워\""
+    },
+    {
+      "id": "10_t3",
+      "kind": "tip",
+      "articleSlug": "10",
+      "articleTitle": "아이 앞에서 존중을 보여주는 부부·공동양육 소통",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "30분 둘만의 쉼",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "주말 30분 산책이나 커피 한 잔으로 부부의 온도를 지켜 주세요.",
+      "warmNote": "수성못·앞산·동촌길"
+    },
+    {
+      "id": "11_d1",
+      "kind": "compare",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 약속 시간을 넘기고도 숙제나 정리를 미루며 버틸 때",
+      "pause": "도대체 몇 번을 말해야 알아들어! 말 안 들으면 혼날 줄 알아!",
+      "pauseNote": "위협과 큰 소리에 아이는 위축되거나 반발심이 커져 대화가 막히기 쉬워요.",
+      "warm": "놀이를 멈추기 아쉽지. 5분 뒤에 타이머가 울리면 정리하고 시작하자.",
+      "warmNote": "마음을 먼저 인정하면서 분명한 기준을 전하면 협조가 한결 수월해져요."
+    },
+    {
+      "id": "11_d2",
+      "kind": "compare",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 화가 나서 문을 세게 닫거나 물건을 거칠게 다룰 때",
+      "pause": "어디서 어른 앞에서 그 버릇이야! 당장 손 들고 서 있어!",
+      "pauseNote": "강압적 훈육이나 벌서기는 공포심만 남기고 감정을 다루는 방법은 배우기 어려워요.",
+      "warm": "지금 많이 속상한가 보네. 그래도 문은 세게 닫으면 위험해. 진정되면 말로 들을게.",
+      "warmNote": "감정은 허용하되 안전한 행동의 한계를 차분히 배울 수 있어요."
+    },
+    {
+      "id": "11_d3",
+      "kind": "compare",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "형제·자매끼리 다투거나 실수로 음료·물건을 쏟았을 때",
+      "pause": "너는 왜 맨날 사고만 쳐! 정말 못 살아, 답답해 죽겠네!",
+      "pauseNote": "인격을 탓하는 말은 아이에게 깊은 수치심과 위축감을 남길 수 있어요.",
+      "warm": "깜짝 놀랐겠다. 다친 데는 없어? 수건 가져와서 같이 닦고 정리해 보자.",
+      "warmNote": "실수를 수습하는 과정을 함께 경험하면 책임감과 문제 해결력이 자라요."
+    },
+    {
+      "id": "11_d4",
+      "kind": "compare",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "보호자가 순간 참지 못하고 아이에게 큰 소리를 내고 말았을 때",
+      "pause": "다 네가 말 안 들어서 어른이 화낸 거야! 네 잘못이잖아!",
+      "pauseNote": "감정의 책임을 아이에게 돌리면 아이는 불안해지고 마음을 닫기 쉬워요.",
+      "warm": "아까 너무 피곤해서 크게 소리쳐서 미안해. 위험해서 놀랐어. 차분히 다시 말할게.",
+      "warmNote": "어른이 실수를 인정하고 사과하는 모습 자체가 가장 좋은 감정 조절 본보기가 돼요."
+    },
+    {
+      "id": "11_t1",
+      "kind": "tip",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "15초 깊은 호흡",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "화가 올라올 때 3번 깊게 숨을 내쉬며 즉각 반응을 늦춰요.",
+      "warmNote": "어른의 타임아웃"
+    },
+    {
+      "id": "11_t2",
+      "kind": "tip",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "목소리 톤 낮추기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "큰 소리보다 낮고 느린 목소리가 아이에게 더 잘 들려요.",
+      "warmNote": "짧은 한 문장"
+    },
+    {
+      "id": "11_t3",
+      "kind": "tip",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "행동만 짚어주기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "\"왜 맨날 이래\" 대신 지금 멈출 행동 1가지만 말해요.",
+      "warmNote": "비난·낙인 멈춤"
+    },
+    {
+      "id": "11_t4",
+      "kind": "tip",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "일관된 약속",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "기분에 따라 바뀌지 않는 작은 규칙을 미리 합의해 둬요.",
+      "warmNote": "예측 가능한 기준"
+    },
+    {
+      "id": "11_t5",
+      "kind": "tip",
+      "articleSlug": "11",
+      "articleTitle": "소리치지 않고 분명한 규칙을 전하는 대화",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "실수 후 회복",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "화를 냈더라도 진정 후 사과하면 아이도 회복을 배워요.",
+      "warmNote": "\"아까 미안했어\""
+    },
+    {
+      "id": "12_d1",
+      "kind": "compare",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "주말에 추워서 집에 있자니 아이가 스마트폰만 보며 지루해할 때",
+      "pause": "추워 죽겠는데 어딜 나가! 돈도 많이 드는데 그냥 집에서 조용히 있어!",
+      "pauseNote": "집 안의 답답함이 커지면 사소한 일로 서로 짜증이 늘어나기 쉬워요.",
+      "warm": "우리 동네 도서관 어린이자료실이나 무료 박물관에 1시간만 다녀올까? 뭐가 좋을지 골라 봐.",
+      "warmNote": "비용 부담 없이 공간을 바꾸는 것만으로도 가족 분위기가 한결 산뜻해져요."
+    },
+    {
+      "id": "12_d2",
+      "kind": "compare",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "체험관이나 박물관에서 아이가 한 코너에만 오래 머물러 있을 때",
+      "pause": "입장료 아깝게 왜 여기만 있어! 빨리 다음 전시관으로 이동하자!",
+      "pauseNote": "재촉을 받으면 즐거운 나들이가 숙제처럼 느껴져 흥미가 떨어지기 쉬워요.",
+      "warm": "여기가 정말 재미있나 보네. 10분 더 놀고 나서 네가 고른 다음 공간으로 가 볼까?",
+      "warmNote": "아이의 호기심과 속도를 존중하면 나들이 자체가 따뜻한 애착 경험이 돼요."
+    },
+    {
+      "id": "12_d3",
+      "kind": "compare",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "야외 빛축제나 공원 산책 중 아이가 춥거나 피곤하다고 칭얼거릴 때",
+      "pause": "여기까지 어렵게 왔는데 벌써 집에 가자고? 조금만 더 참아!",
+      "pauseNote": "컨디션이 떨어진 상태에서 무리하면 좋은 추억보다 울음과 다툼으로 끝나기 쉬워요.",
+      "warm": "손이 많이 시리지? 여기서 예쁜 빛 사진 한 장만 찍고 따뜻한 곳에서 쉬었다 가자.",
+      "warmNote": "아이의 몸 상태를 살피며 유연하게 마무리하면 즐거운 기억으로 남을 수 있어요."
+    },
+    {
+      "id": "12_d4",
+      "kind": "compare",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "나들이를 마치고 집으로 돌아오는 길에 하루를 마무리할 때",
+      "pause": "오늘 그렇게 뛰어다녔으니 집에 가면 바로 씻고 공부부터 해!",
+      "pauseNote": "귀갓길 잔소리는 모처럼 쌓은 즐거운 기분을 금세 가라앉히기 쉬워요.",
+      "warm": "오늘 함께 걸어서 정말 좋았어. 너는 오늘 본 것 중에 뭐가 제일 기억에 남아?",
+      "warmNote": "좋았던 장면을 말로 나누면 정서적 연결감과 가족의 긍정 기억이 깊어져요."
+    },
+    {
+      "id": "12_t1",
+      "kind": "tip",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "출발 전 예약 확인",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "대구어린이세상·어린이박물관은 공식 누리집 사전 예약을 먼저 확인하세요.",
+      "warmNote": "월요일 휴관 체크"
+    },
+    {
+      "id": "12_t2",
+      "kind": "tip",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "우대·무료 증빙",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "36개월 미만·수급자·장애인·대구시민 할인 증빙을 챙기면 부담이 줄어요.",
+      "warmNote": "신분증·증빙 지참"
+    },
+    {
+      "id": "12_t3",
+      "kind": "tip",
+      "articleSlug": "12",
+      "articleTitle": "추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "짧고 여유롭게",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "모든 전시를 다 보려 애쓰기보다 아이가 좋아하는 1~2곳에 머물러 보세요.",
+      "warmNote": "1~2시간 알찬 나들이"
+    },
+    {
+      "id": "13_d1",
+      "kind": "compare",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "집안일이 산더미인데 아이가 계속 놀아 달라며 매달려 지칠 때",
+      "pause": "지금 바빠 죽겠는데 왜 자꾸 귀찮게 해! 알아서 좀 놀아!",
+      "pauseNote": "지친 마음이 날 선 말로 나가면 아이는 위축되고 보호자도 곧 자책에 빠지기 쉬워요.",
+      "warm": "지금 어른도 몸이 많이 피곤해서 10분만 숨 돌리고 싶어. 타이머 울리면 같이 책 한 권 읽자.",
+      "warmNote": "보호자의 피로를 솔직하고 부드럽게 알려주면 아이도 기다림과 배려를 배울 수 있어요."
+    },
+    {
+      "id": "13_d2",
+      "kind": "compare",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "한부모·조손 가정으로 다른 가정과 비교하며 스스로를 탓할 때",
+      "pause": "내가 부족해서 아이한테 남들만큼 못 해 주는구나. 다 내 잘못이야.",
+      "pauseNote": "깊은 자책감은 에너지를 더 빨리 마음 지침시켜 일상 돌봄까지 버겁게 만들어요.",
+      "warm": "혼자서도 여기까지 정말 애써 왔어. 완벽하지 않아도 아이 곁을 지키는 마음이 제일 커.",
+      "warmNote": "자기비난을 멈추고 노력을 인정해 주면 다시 일어설 정서적 여유가 생겨요."
+    },
+    {
+      "id": "13_d3",
+      "kind": "compare",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "조부모(어르신)가 체력적으로 버겁고 요즘 학교·스마트폰 양육이 막막할 때",
+      "pause": "늙어서 힘도 없고 요즘 애들 건 아무것도 모르겠어. 그냥 내버려 둬야지.",
+      "pauseNote": "혼자 끙끙 앓거나 포기하면 세대 간 거리감과 돌봄 피로가 함께 커질 수 있어요.",
+      "warm": "혼자 다 알기 어렵네. 가족센터나 상담원 선생님께 학습·돌봄 도움을 한번 여쭤보자.",
+      "warmNote": "온가족보듬사업(배움지도사·키움보듬이) 등 지역 지원을 연결하면 부담이 크게 줄어요."
+    },
+    {
+      "id": "13_d4",
+      "kind": "compare",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "하루 종일 긴장하다가 밤에 눈물이 나거나 무기력이 깊어질 때",
+      "pause": "내가 쓰러지면 안 되니까 무조건 참아야 해. 힘들다고 말하면 안 돼.",
+      "pauseNote": "도움을 미루고 버티기만 하면 우울감과 신체 피로가 깊어질 수 있어요.",
+      "warm": "요즘 마음이 너무 무거워. 내일 정신건강복지센터나 담당 상담원께 편하게 이야기해 보자.",
+      "warmNote": "전문 상담과 공적 자원에 기대어 숨통을 틔우면 보호자와 아이 모두 더 안전해져요."
+    },
+    {
+      "id": "13_t1",
+      "kind": "tip",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "70점 하루 인정",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "매일 100점을 채우려 하면 금방 지쳐요. 오늘 70점이어도 충분해요.",
+      "warmNote": "완벽보다 안전"
+    },
+    {
+      "id": "13_t2",
+      "kind": "tip",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "5분 고정 휴식",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "'시간 나면 쉬어야지' 대신 매일 같은 5분을 나만의 쉼으로 예약해요.",
+      "warmNote": "하루 5분 숨 고르기"
+    },
+    {
+      "id": "13_t3",
+      "kind": "tip",
+      "articleSlug": "13",
+      "articleTitle": "완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "함께 키우는 용기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "돌봄·학습·심리 지원은 아이와 보호자 모두를 위한 정당한 권리예요.",
+      "warmNote": "1577-9337 · 129"
+    },
+    {
+      "id": "14_d1",
+      "kind": "compare",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "학교 끝나고 돌아온 자녀에게 안부를 물었더니 \"몰라요, 됐어요\" 할 때",
+      "pause": "내가 걱정돼서 물어보는데 말투가 그게 뭐야! 대답 똑바로 해!",
+      "pauseNote": "태도를 먼저 혼내면 아이는 마음을 더 굳게 닫고 대화를 피하게 돼요.",
+      "warm": "오늘 하루가 많이 피곤했나 보네. 잠깐 쉬고, 얘기하고 싶을 때 말해 줘.",
+      "warmNote": "지친 마음을 먼저 알아주면 아이가 방어를 풀고 나중에 스스로 말을 꺼내기 쉬워요."
+    },
+    {
+      "id": "14_d2",
+      "kind": "compare",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "학업·진로 이야기를 꺼냈더니 \"알아서 할게요, 신경 쓰지 마세요\" 할 때",
+      "pause": "네가 알아서 뭘 했는데! 지금 성적 가지고 큰소리칠 때야?",
+      "pauseNote": "비교와 추궁은 아이 안의 불안과 무기력을 더 크게 만들 수 있어요.",
+      "warm": "스스로 해 보려는데 어른 말이 부담스러웠구나. 도움이 필요할 때만 말해 줘.",
+      "warmNote": "자율성과 부담감을 함께 인정해 주면 오히려 진솔한 고민을 나누기 쉬워져요."
+    },
+    {
+      "id": "14_d3",
+      "kind": "compare",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "대화가 어긋나며 자녀가 \"어른이랑은 말이 안 통해요!\" 하고 방문을 닫을 때",
+      "pause": "어디서 방문을 쾅 닫아! 당장 문 열고 나와서 끝까지 얘기해!",
+      "pauseNote": "감정이 격한 상태에서 강제로 대화를 이어가면 상처만 깊어지기 쉬워요.",
+      "warm": "지금은 서로 마음이 급해졌네. 각자 좀 진정하고 저녁 먹고 다시 이야기하자.",
+      "warmNote": "잠시 멈추고 시간을 두면 감정 싸움 대신 진짜 속마음을 들을 여지가 생겨요."
+    },
+    {
+      "id": "14_d4",
+      "kind": "compare",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "자녀가 친구나 학교 문제로 유독 예민해져 사소한 말에도 쏘아붙일 때",
+      "pause": "네가 성격을 그따위로 하니까 친구들하고도 문제가 생기지!",
+      "pauseNote": "단정과 비난은 아이가 힘들 때 보호자에게 기대기 어렵게 만들어요.",
+      "warm": "요즘 신경 쓰이는 일이 많아서 마음이 날카로워진 것 같아. 답답한 거 있으면 들어줄게.",
+      "warmNote": "평가 없이 편이 되어 주는 태도가 청소년에게 가장 큰 정서적 안전망이 됩니다."
+    },
+    {
+      "id": "14_t1",
+      "kind": "tip",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "말투보다 마음 보기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "\"됐어요\" 뒤에는 '지쳤어요·혼자 있고 싶어요'가 숨어 있을 수 있어요.",
+      "warmNote": "관점 바꾸기"
+    },
+    {
+      "id": "14_t2",
+      "kind": "tip",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "'왜' 대신 '무엇'",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "\"왜 그랬어?\" 추궁보다 \"어떤 점이 제일 걸려?\"로 물어보세요.",
+      "warmNote": "열린 질문"
+    },
+    {
+      "id": "14_t3",
+      "kind": "tip",
+      "articleSlug": "14",
+      "articleTitle": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+      "target": "보호자",
+      "targetAge": "청소년(13~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "안전기지 지키기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "당장 대화가 짧아도 곁을 지키는 꾸준한 태도가 신뢰를 이어가요.",
+      "warmNote": "\"언제든 들을게\""
+    },
+    {
+      "id": "L01_d1",
+      "kind": "compare",
+      "articleSlug": "L01",
+      "articleTitle": "서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 새 가족 호칭이나 변화된 생활에 어색해할 때",
+      "pause": "이제 한 가족이 됐는데 왜 아직도 낯설어해? 빨리 편하게 불러야지.",
+      "pauseNote": "아이가 자기 감정을 숨기거나 기대에 맞춰야 한다는 압박을 느낄 수 있어요.",
+      "warm": "새롭게 익숙해지는 데 시간이 걸리는 건 자연스러운 거야. 네가 편할 때 천천히 불러 줘도 괜찮아.",
+      "warmNote": "아이의 속도를 존중받는 경험이 쌓이면서 마음의 문이 한결 부드럽게 열릴 수 있어요."
+    },
+    {
+      "id": "L01_d2",
+      "kind": "compare",
+      "articleSlug": "L01",
+      "articleTitle": "서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "언어나 생활 습관 차이로 가족 간 오해가 생겼을 때",
+      "pause": "한국에서는 원래 이렇게 하는 거야. 왜 자꾸 다르게 해?",
+      "pauseNote": "다름이 잘못으로 느껴져 대화가 위축되거나 서운함이 커질 수 있어요.",
+      "warm": "우리 서로 익숙한 방식이 조금 다르구나. 각각 어떤 점이 편한지 이야기해서 우리 집만의 방법을 정해 보자.",
+      "warmNote": "서로의 배경을 존중하며 함께 규칙을 만드는 협력적인 가족 분위기가 자라나요."
+    },
+    {
+      "id": "L01_t1",
+      "kind": "tip",
+      "articleSlug": "L01",
+      "articleTitle": "서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "가족 사진과 공동의 작은 추억 만들기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "주말에 가까운 공원을 함께 걷거나 간단한 간식을 같이 만들며 찍은 사진을 눈에 띄는 곳에 두면 소속감이 자연스럽게 자랄 수 있어요.",
+      "warmNote": "\"오늘 같이 만든 과일 간식 정말 맛있었지? 사진 한 장 남겨 두자.\""
+    },
+    {
+      "id": "L01_t2",
+      "kind": "tip",
+      "articleSlug": "L01",
+      "articleTitle": "서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "양육자끼리 먼저 규칙의 큰 틀 맞추기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "함께 아이를 돌보는 어른이 있다면, 아이 앞이 아닌 조용한 시간에 식사·취침·안전 등 꼭 지킬 2~3가지 기준을 미리 맞춰 두어 보세요.",
+      "warmNote": "\"아이 앞에서는 서로의 말을 먼저 존중하고, 다른 의견은 저녁에 둘이서 정리해요.\""
+    },
+    {
+      "id": "L02_d1",
+      "kind": "compare",
+      "articleSlug": "L02",
+      "articleTitle": "천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "준비물을 챙기다 중간에 딴짓을 하며 멈춰 있을 때",
+      "pause": "너는 왜 맨날 한 번에 끝내지를 못해? 정신 차리고 빨리 챙겨!",
+      "pauseNote": "꾸중을 들으면 위축되거나 긴장이 커져 오히려 다음 순서를 떠올리기 더 어려워질 수 있어요.",
+      "warm": "잠깐 다른 게 눈에 들어왔구나. 지금 필통까지 넣었으니까, 다음엔 공책 한 권만 넣어 볼까?",
+      "warmNote": "이미 해낸 부분을 짚고 다음 한 단계만 알려 주면 아이가 부담 없이 다시 움직일 수 있어요."
+    },
+    {
+      "id": "L02_d2",
+      "kind": "compare",
+      "articleSlug": "L02",
+      "articleTitle": "천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "숙제나 읽기에 시간이 오래 걸려 아이가 의욕을 잃을 때",
+      "pause": "다른 친구들은 벌써 다 했는데 이것도 못 하면 어떡해?",
+      "pauseNote": "비교하는 말은 아이의 자신감을 떨어뜨리고 배움 자체를 피하고 싶게 만들 수 있어요.",
+      "warm": "이 부분이 조금 길어서 힘들었구나. 오늘은 여기 두 줄까지만 같이 해 보고 5분 쉬자.",
+      "warmNote": "과제를 작게 나누어 주면 '나도 끝까지 해냈다'는 성공 경험이 차곡차곡 쌓여요."
+    },
+    {
+      "id": "L02_t1",
+      "kind": "tip",
+      "articleSlug": "L02",
+      "articleTitle": "천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "책상 위 시각 자극 줄이기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "공부나 정리 시간에는 책상 위에 지금 필요한 필기구와 공책 한 권만 남겨 두면 아이가 눈길이 덜 흩어지고 한 가지에 머무르기 쉬워져요.",
+      "warmNote": "\"지금 쓰는 연필이랑 공책만 남기고 나머지는 바구니에 잠시 쉬게 해 두자.\""
+    },
+    {
+      "id": "L02_t2",
+      "kind": "tip",
+      "articleSlug": "L02",
+      "articleTitle": "천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드",
+      "target": "보호자",
+      "targetAge": "초등(7~12세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "전환 5분 전 미리 예고하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "놀이나 쉬는 시간을 갑자기 끊으면 실랑이가 커질 수 있어요. 5분 전, 1분 전 부드럽게 예고해 주면 마음의 준비를 하는 데 도움이 됩니다.",
+      "warmNote": "\"5분 뒤에 타이머 울리면 블록 정리하고 저녁 먹을 시간이야.\""
+    },
+    {
+      "id": "L03_d1",
+      "kind": "compare",
+      "articleSlug": "L03",
+      "articleTitle": "나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 & 대화 질문 4선",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "산책 도중 서로 다른 양육 방식 이야기가 나왔을 때",
+      "pause": "당신은 매번 너무 엄격해서 아이가 주눅 들잖아. 좀 부드럽게 해.",
+      "pauseNote": "상대방을 평가하는 말투는 방어심을 높여 모처럼의 산책 분위기가 굳어질 수 있어요.",
+      "warm": "아이에게 규칙을 알려 주려는 마음은 나도 같은데, 말투가 조금 부드러우면 아이가 더 잘 들을 것 같아. 우리 기준을 같이 맞춰 볼까?",
+      "warmNote": "공통된 목표를 먼저 인정하면 서로의 방식을 존중하며 공동양육 기준을 조율하기 쉬워져요."
+    },
+    {
+      "id": "L03_d2",
+      "kind": "compare",
+      "articleSlug": "L03",
+      "articleTitle": "나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 & 대화 질문 4선",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "평소에 쌓였던 돌봄 피로를 상대방에게 전하고 싶을 때",
+      "pause": "집안일이랑 아이 챙기는 건 맨날 나 혼자 다 하는 것 같아.",
+      "pauseNote": "'맨날·혼자' 같은 단정 표현은 상대방도 자신의 수고를 몰라준다는 서운함을 느끼게 할 수 있어요.",
+      "warm": "요즘 저녁 시간대에 준비할 게 한꺼번에 몰려서 내가 많이 지치는 편이야. 저녁 정리 중 한 가지만 같이 나눠 줄 수 있을까?",
+      "warmNote": "구체적인 시간대와 부탁을 전하면 상대방이 바로 도울 수 있는 행동이 또렷해져요."
+    },
+    {
+      "id": "L03_t1",
+      "kind": "tip",
+      "articleSlug": "L03",
+      "articleTitle": "나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 & 대화 질문 4선",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "대화가 잠깐 뜨거워지면 '20분 숨 고르기' 쓰기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "걷다가 의견이 엇갈려 목소리가 커지려 한다면 5~20분 정도 잠시 조용히 풍경을 보며 걷다가 마음이 가라앉은 뒤 다시 이어가 보세요.",
+      "warmNote": "\"잠깐만 숨 좀 돌리고 저기 벤치에서 차 마시면서 차분하게 이야기하자.\""
+    },
+    {
+      "id": "L03_t2",
+      "kind": "tip",
+      "articleSlug": "L03",
+      "articleTitle": "나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 & 대화 질문 4선",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [
+        "FM-01",
+        "FM-02",
+        "FM-06",
+        "별거",
+        "이혼"
+      ],
+      "coupleOnly": true,
+      "situation": "아이와 함께 걷는 주말 가족 산책으로도 응용하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "단둘이 시간을 내기 어려운 주에는 아이와 함께 수성못이나 앞산 빨래터공원을 천천히 걸으며 위 4가지 질문을 가족 버전으로 나누어 보셔도 좋아요.",
+      "warmNote": "\"오늘 우리 가족 산책길에서 가장 예뻤던 풍경 하나씩 말해 볼까?\""
+    },
+    {
+      "id": "L04_d1",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 실수로 물이나 음식을 쏟았을 때",
+      "pause": "조심하라고 몇 번을 말했어! 왜 맨날 흘리고 다녀?",
+      "pauseNote": "아이가 놀란 마음에 꾸중까지 겹치면 스스로를 탓하거나 실수를 숨기려 할 수 있어요.",
+      "warm": "깜짝 놀랐지? 다친 데는 없어? 수건 가져와서 같이 닦으면 금방 깨끗해져.",
+      "warmNote": "안전을 먼저 살피고 함께 수습하면 아이가 실수를 두려워하지 않고 책임감을 배울 수 있어요."
+    },
+    {
+      "id": "L04_d2",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 약속한 시간이 지났는데도 놀이나 화면을 멈추지 않을 때",
+      "pause": "약속 안 지킬 거면 앞으로 아예 못 하게 할 줄 알아!",
+      "pauseNote": "위협적인 말투는 일시적으로 멈추게 해도 반발심과 억울함을 키우기 쉬워요.",
+      "warm": "재미있어서 멈추기 아쉽지. 그래도 우리 정한 시간이 됐네. 지금 바로 끌까, 1분 뒤에 끌까?",
+      "warmNote": "아쉬움을 인정하면서 작은 선택권을 건네면 아이가 스스로 규칙을 지키기 한결 수월해져요."
+    },
+    {
+      "id": "L04_d3",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 속상한 일을 털어놓으며 울거나 짜증을 낼 때",
+      "pause": "별일도 아닌데 뭘 그렇게 울어. 네가 먼저 잘못한 건 아니고?",
+      "pauseNote": "감정을 축소하거나 원인을 따지면 다음부터 힘든 일을 어른에게 꺼내기 어려워져요.",
+      "warm": "오늘 그런 일이 있어서 많이 속상했겠구나. 천천히 이야기해 줘, 끝까지 들을게.",
+      "warmNote": "감정을 먼저 수용받는 경험은 아이의 마음을 진정시키고 보호자와의 신뢰를 깊게 해 줘요."
+    },
+    {
+      "id": "L04_d4",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "사춘기 자녀가 짧은 대답만 하고 방으로 들어가려 할 때",
+      "pause": "어른이 묻는데 말투가 그게 뭐야? 요즘 왜 이렇게 까칠해?",
+      "pauseNote": "말투를 정면으로 지적하면 대화가 즉시 단절되고 감정 소모만 커질 수 있어요.",
+      "warm": "오늘 많이 피곤해 보이네. 잠깐 쉬고 나와서 이야기하고 싶을 때 말해 줘.",
+      "warmNote": "한 발 물러서 여지를 남기면 아이가 마음을 추스른 뒤 스스로 대화의 문을 열기 쉬워져요."
+    },
+    {
+      "id": "L04_d5",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "아이가 시험이나 과제 결과가 기대만큼 나오지 않아 풀이 죽어 있을 때",
+      "pause": "그러게 미리미리 공부하라고 했잖아. 이 점수 받아서 어떡할래?",
+      "pauseNote": "이미 속상한 마음에 핀잔이 더해지면 배우려는 의욕과 자존감이 함께 낮아질 수 있어요.",
+      "warm": "기대보다 아쉬워서 속상하겠네. 그래도 끝까지 해 본 건 잘했어. 다음에 어떤 부분만 같이 보완해 볼까?",
+      "warmNote": "과정을 인정하고 다음 방향을 함께 찾으면 아이가 실패를 배움의 경험으로 받아들일 수 있어요."
+    },
+    {
+      "id": "L04_d6",
+      "kind": "compare",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "바쁜 아침 등원·등교 준비로 가족 모두 마음이 급해질 때",
+      "pause": "빨리빨리 좀 해! 너 때문에 또 지각하게 생겼잖아!",
+      "pauseNote": "다그치는 말투는 아이를 더 긴장시켜 움직임을 느리게 만들고 아침 분위기를 무겁게 해요.",
+      "warm": "지금 나가기 10분 전이야. 외투랑 가방 중에 뭐부터 먼저 챙길까?",
+      "warmNote": "남은 시간과 눈앞의 행동 한 가지를 또렷하게 알려 주면 실랑이 없이 준비를 마칠 수 있어요."
+    },
+    {
+      "id": "L04_t1",
+      "kind": "tip",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "문장 앞 '3초 멈춤' 습관 들이기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "지적하고 싶은 말이 목 끝까지 올라올 때 속으로 하나, 둘, 셋만 세고 첫 단어를 부드럽게 골라 보세요.",
+      "warmNote": "\"왜 또…\" 대신 \"잠깐, 여기 같이 볼까?\""
+    },
+    {
+      "id": "L04_t2",
+      "kind": "tip",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "'~하지 마'를 '~해 보자'로 바꾸기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "금지 표현보다 지금 바로 할 수 있는 구체적인 행동을 알려 주면 아이가 훨씬 쉽게 따라올 수 있어요.",
+      "warmNote": "\"뛰지 마!\" → \"복도에서는 천천히 걸어 보자.\""
+    },
+    {
+      "id": "L04_t3",
+      "kind": "tip",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "'맨날·항상' 대신 '오늘·지금' 쓰기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "과거를 묶어 일반화하는 단어를 빼고 지금 눈앞의 한 가지 상황만 말하면 불필요한 감정 다툼이 줄어들어요.",
+      "warmNote": "\"맨날 안 치우네\" → \"지금 거실 블록만 바구니에 넣어 줄래?\""
+    },
+    {
+      "id": "L04_t4",
+      "kind": "tip",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "지시 뒤에 '부탁과 고마움' 한 스푼 더하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "가족 사이라도 명령형 어미 대신 \"~해 줄래?\", \"고마워\"를 붙이면 존중받는 분위기가 자연스럽게 살아나요.",
+      "warmNote": "\"물 떠 와\" → \"물 한 잔만 갖다줄래? 고마워.\""
+    },
+    {
+      "id": "L04_t5",
+      "kind": "tip",
+      "articleSlug": "L04",
+      "articleTitle": "말투 한 끗으로 달라지는 아이·가족 소통법",
+      "target": "보호자",
+      "targetAge": "전연령(0~18세)",
+      "familyBlock": [],
+      "coupleOnly": false,
+      "situation": "목소리가 커졌을 때 짧게 사과하고 회복하기",
+      "pause": "",
+      "pauseNote": "",
+      "warm": "완벽하게 차분할 수 없는 날도 있어요. 보호자가 먼저 실수를 인정하는 모습은 아이에게 건강한 사과법을 보여 줍니다.",
+      "warmNote": "\"아까 내가 너무 급해서 목소리가 커졌네. 미안해, 다시 차분히 이야기하자.\""
+    }
+  ],
+  "bingo": {
+    "cells": [
+      "아이 눈을 맞추며 3분 동안 이야기 듣기",
+      "하루 한 번 \"고마워\" 따뜻하게 말하기",
+      "잠들기 전 오늘 좋았던 일 1가지 나누기",
+      "함께 물 한 잔 마시며 3초 숨 고르기",
+      "주말에 가까운 공원 20분 함께 걷기",
+      "아이의 작은 시도 1가지 구체적으로 칭찬하기",
+      "스마트폰 내려놓고 15분 보드게임·그림 그리기",
+      "보호자 스스로에게 10분 따뜻한 차 휴식 주기",
+      "이번 주 가족 식사 때 웃긴 이야기 1개 나누기"
+    ],
+    "missions": [
+      {
+        "time": "30분",
+        "age": "전연령",
+        "title": "우리 동네 보물찾기 산책",
+        "desc": "집 근처 공원이나 산책로를 걸으며 계절 꽃·나무·재미있는 간판 3가지를 함께 찾아 사진으로 남겨 보세요."
+      },
+      {
+        "time": "1시간",
+        "age": "영유아·초등",
+        "title": "우리 집 작은 도서관 나들이",
+        "desc": "가까운 구립·공공 도서관에 들러 각자 읽고 싶은 책 1권씩 고르고 20분간 나란히 앉아 책장을 넘겨 보세요."
+      },
+      {
+        "time": "40분",
+        "age": "전연령",
+        "title": "가족 간식 함께 만들기",
+        "desc": "과일 꼬치나 주먹밥처럼 간단한 간식을 역할을 나눠 함께 만들며 오늘 기분을 편하게 나눠 보세요."
+      },
+      {
+        "time": "1시간",
+        "age": "초등·청소년",
+        "title": "서로의 플레이리스트 1곡 듣기",
+        "desc": "보호자와 아이가 요즘 좋아하는 노래를 한 곡씩 들려주고, 왜 좋은지 평가 없이 들어만 주는 시간을 가져 보세요."
+      },
+      {
+        "time": "15분",
+        "age": "전연령",
+        "title": "우리 집 감정 날씨 그리기",
+        "desc": "종이에 오늘 내 마음을 맑음·구름·비·바람으로 그려 보고 서로의 날씨를 따뜻하게 물어봐 주세요."
+      },
+      {
+        "time": "1시간",
+        "age": "전연령",
+        "title": "대구 실내 문화공간 무료 탐방",
+        "desc": "국립대구박물관이나 대구어린이세상 등 가까운 실내 공간에서 천천히 구경하며 기억에 남는 전시 1개를 골라 보세요."
+      },
+      {
+        "time": "20분",
+        "age": "영유아·초등",
+        "title": "역할 바꾸기 5분 놀이",
+        "desc": "아이가 어른 역할을, 보호자가 아이 역할을 잠시 맡아 서로의 하루를 유쾌하게 체험해 보세요."
+      },
+      {
+        "time": "30분",
+        "age": "전연령",
+        "title": "칭찬 포스트잇 냉장고 붙이기",
+        "desc": "가족 각자의 장점이나 고마웠던 순간을 짧은 메모로 적어 눈에 잘 띄는 곳에 붙여 두어 보세요."
+      },
+      {
+        "time": "1시간",
+        "age": "전연령",
+        "title": "수성못·앞산·동촌 가벼운 걷기",
+        "desc": "주말 오전이나 해 질 녘, 편안한 신발을 신고 30분 이상 천천히 걸으며 다음 주 하고 싶은 일을 이야기해 보세요."
+      },
+      {
+        "time": "20분",
+        "age": "초등·청소년",
+        "title": "우리 집 디지털 쉼표 타임",
+        "desc": "주말 저녁 30분만 온 가족이 휴대전화를 거실 바구니에 잠시 두고 따뜻한 차나 간식을 나눠 보세요."
+      },
+      {
+        "time": "30분",
+        "age": "영유아",
+        "title": "촉감·소리 숨바꼭질 놀이",
+        "desc": "집 안에 있는 부드러운 수건, 바스락거리는 종이 등으로 아이와 감각을 느끼며 안전하게 놀아 보세요."
+      },
+      {
+        "time": "15분",
+        "age": "보호자",
+        "title": "보호자 나만의 15분 마음 충전",
+        "desc": "아이와 함께하는 시간만큼 어른의 쉼표도 중요해요. 따뜻한 차 한 잔과 스트레칭으로 내 호흡을 먼저 챙겨 보세요."
+      }
+    ]
+  },
+  "tests": [
+    {
+      "id": "battery",
+      "badge": "점검 1 · 보호자용",
+      "title": "보호자 마음 배터리 점검",
+      "subtitle": "요즘 내 마음의 에너지와 쉼표가 얼마나 필요한지 부드럽게 살펴보아요.",
+      "questions": [
+        "아침에 눈을 떴을 때 하루를 시작할 기운이 평소보다 적게 느껴질 때가 있다.",
+        "별일 아닌 아이의 실수에도 평소보다 마음이 먼저 급해지거나 지칠 때가 있다.",
+        "온종일 아이와 집안일을 챙기느라 나 자신을 위한 10분도 내기 어려웠다.",
+        "힘들 때 도움을 청하거나 잠시 기대고 싶은 어른·기관을 떠올리기 어렵다.",
+        "하루를 마칠 때 \"오늘도 잘 못 해준 것 같다\"는 미안함이 자주 남는다."
+      ],
+      "results": [
+        {
+          "maxScore": 5,
+          "title": "마음 배터리가 비교적 안정적으로 유지되고 있어요",
+          "message": "일상 속에서 자신만의 속도와 호흡을 잘 지켜가고 계세요. 지금처럼 하루 10분의 작은 쉼표와 가족과의 따뜻한 대화를 이어가 보시면 좋아요.",
+          "links": [
+            {
+              "label": "마음을 편안하게 하는 일상 루틴",
+              "href": "card/03/"
+            },
+            {
+              "label": "주말 가족 미션·빙고 보기",
+              "href": "g/bingo/"
+            }
+          ]
+        },
+        {
+          "maxScore": 10,
+          "title": "잠시 숨을 고르고 에너지를 채워 줄 시점이에요",
+          "message": "매일 애쓰시느라 마음이 조금씩 피로해졌을 수 있어요. 완벽하지 않아도 괜찮습니다. 오늘 하루 10분만 보호자님 자신에게 따뜻한 휴식을 선물하고, 우리 동네 돌봄 자원도 가볍게 살펴보세요.",
+          "links": [
+            {
+              "label": "완벽한 어른이 아니어도 괜찮아요",
+              "href": "card/13/"
+            },
+            {
+              "label": "소리치지 않고 규칙 전하는 대화",
+              "href": "card/11/"
+            }
+          ]
+        },
+        {
+          "maxScore": 15,
+          "title": "혼자 감당하기보다 따뜻한 도움을 나누면 좋아요",
+          "message": "지금까지 혼자서 정말 많은 무게를 견뎌 오셨어요. 양육은 혼자 다 해내야 하는 일이 아닙니다. 대구 공적 돌봄·가족센터·마음상담 자원을 통해 부담을 나누어 보세요.",
+          "links": [
+            {
+              "label": "우리 동네 양육·돌봄 공적 자원",
+              "href": "card/09/"
+            },
+            {
+              "label": "대구 공적 복지자원 716건 찾기",
+              "href": "g/welfare/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teen",
+      "badge": "점검 2 · 청소년 가족",
+      "title": "사춘기 소통 온도 체크",
+      "subtitle": "청소년 자녀와 요즘 대화 온도가 어떤지, 어디서 숨을 고르면 좋을지 확인해 보아요.",
+      "questions": [
+        "아이에게 말을 걸면 짧은 대답만 돌아오거나 방문을 닫고 들어가는 일이 잦다.",
+        "걱정되는 마음에 건넨 말이 어느새 잔소리나 길어진 훈계로 이어질 때가 있다.",
+        "아이의 날 선 말투에 나도 모르게 감정이 올라와 대화가 끊긴 적이 있다.",
+        "아이의 사생활(방·휴대전화)을 어디까지 존중해야 할지 기준이 헷갈릴 때가 있다.",
+        "최근 일주일간 공부·생활 지적 없이 아이가 좋아하는 주제로 5분 이상 대화하기 어려웠다."
+      ],
+      "results": [
+        {
+          "maxScore": 5,
+          "title": "서로의 경계를 존중하며 따뜻한 소통이 이어지고 있어요",
+          "message": "사춘기 자녀의 변화 속에서도 안정적인 대화의 문을 잘 열어두고 계세요. 지금처럼 존중과 경청의 태도를 이어가 보시면 더욱 든든한 신뢰가 쌓여요.",
+          "links": [
+            {
+              "label": "사춘기 자율성 존중과 건강한 경계",
+              "href": "card/06/"
+            },
+            {
+              "label": "청소년 마음 라운지 둘러보기",
+              "href": "g/youth/"
+            }
+          ]
+        },
+        {
+          "maxScore": 10,
+          "title": "말투보다 그 뒤의 마음을 한 박자 먼저 읽어 볼 때예요",
+          "message": "사춘기에는 아이도 자신의 감정을 말로 정리하기 어려워 퉁명스럽게 표현할 때가 많아요. 한마디만 줄이고 \"그랬구나, 많이 신경 쓰였겠네\"로 첫 문장을 열어 보시면 분위기가 달라질 수 있어요.",
+          "links": [
+            {
+              "label": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+              "href": "card/14/"
+            },
+            {
+              "label": "한눈에 대화 카드 바로 보기",
+              "href": "g/snack/"
+            }
+          ]
+        },
+        {
+          "maxScore": 15,
+          "title": "잠시 대화를 쉬어가며 상담 도움을 함께 받아 보세요",
+          "message": "마음이 가까울수록 대화가 더 어렵게 느껴지기도 해요. 청소년전화 1388은 청소년뿐 아니라 보호자님도 무료로 상담받을 수 있으니 가볍게 마음을 나누어 보셔도 좋아요.",
+          "links": [
+            {
+              "label": "사춘기 자녀의 날 선 말 뒤 감정 읽기",
+              "href": "card/14/"
+            },
+            {
+              "label": "대구 공적 복지·상담 자원 보기",
+              "href": "g/welfare/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperament",
+      "badge": "점검 3 · 영유아·초등",
+      "title": "우리 아이 기질·일상 돌봄 점검",
+      "subtitle": "아이의 고유한 속도와 생활 리듬에 맞춘 돌봄 포인트를 찾아보아요.",
+      "questions": [
+        "새로운 장소나 낯선 일정이 생기면 아이가 긴장하거나 시간이 오래 걸리는 편이다.",
+        "놀이나 스마트폰을 멈추고 다음 일정으로 넘어갈 때 실랑이가 자주 생긴다.",
+        "감정이 올라오면 울음이나 몸짓으로 표현이 커져 달래기까지 시간이 걸린다.",
+        "보호자의 속도와 아이의 속도가 달라 서로 답답하게 느껴질 때가 있다.",
+        "하루 일과(식사·놀이·취침)를 미리 예고해 주면 아이가 훨씬 편안해하는 편이다."
+      ],
+      "results": [
+        {
+          "maxScore": 5,
+          "title": "아이의 속도와 일상이 조화롭게 맞아가고 있어요",
+          "message": "아이의 기질을 잘 이해하고 편안한 리듬을 만들어 주고 계세요. 주말 가족 나들이나 감정 대화 놀이로 즐거운 경험을 더해 보시면 좋아요.",
+          "links": [
+            {
+              "label": "아이의 마음을 여는 감정 읽기 3단계",
+              "href": "card/01/"
+            },
+            {
+              "label": "대구 겨울 축제·가족나들이 안내",
+              "href": "card/12/"
+            }
+          ]
+        },
+        {
+          "maxScore": 10,
+          "title": "미리 예고하고 선택지를 주는 일상 루틴이 큰 도움이 돼요",
+          "message": "아이마다 자극을 받아들이는 속도가 달라요. 전환 5분 전 미리 알려주고, 두 가지 작은 선택지를 건네면 실랑이가 훨씬 부드럽게 줄어들 수 있어요.",
+          "links": [
+            {
+              "label": "아이마다 다른 속도와 감각: 기질의 이해",
+              "href": "card/02/"
+            },
+            {
+              "label": "다투지 않고 정하는 스마트폰 약속",
+              "href": "card/07/"
+            }
+          ]
+        },
+        {
+          "maxScore": 15,
+          "title": "아이의 속도에 맞춘 작은 단계와 공적 지원이 함께하면 좋아요",
+          "message": "기질이 예민하거나 전환이 어려운 아이를 돌보는 일은 많은 에너지가 들어요. 작은 성공을 격려하면서, 필요할 땐 대구 지역 발달·양육 지원 자원도 편하게 활용해 보세요.",
+          "links": [
+            {
+              "label": "떼쓰기 뒤의 마음을 알아채 주는 3단계",
+              "href": "card/05/"
+            },
+            {
+              "label": "우리 동네 양육·돌봄 공적 자원",
+              "href": "card/09/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weeklyPoll": {
+    "id": "poll_2026_12_w3",
+    "question": "다음 호 「마음결」에서 가장 먼저 만나보고 싶은 주제는 무엇인가요?",
+    "options": [
+      {
+        "key": "winter_indoor",
+        "label": "겨울방학 대구 무료 실내 나들이·도서관 코스",
+        "seed": 34
+      },
+      {
+        "key": "morning_routine",
+        "label": "아침 등원·등교 시간 실랑이 줄이는 대화법",
+        "seed": 28
+      },
+      {
+        "key": "teen_study",
+        "label": "사춘기 자녀와 진로·생활 습관 편하게 이야기하기",
+        "seed": 22
+      },
+      {
+        "key": "caregiver_rest",
+        "label": "보호자를 위한 10분 마음 회복·공적 돌봄 안내",
+        "seed": 19
+      }
+    ]
+  }
+}
