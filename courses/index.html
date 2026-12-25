@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ko" data-root="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>단계별 성장 코스 | 긍정양육 매거진 마음결</title>
+  <meta name="description" content="영유아부터 사춘기, 다양한 가족 형태까지 지금 우리 집에 맞는 긍정양육 코스를 단계별로 이어 읽어 보세요.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="긍정양육 매거진 마음결">
+  <meta property="og:title" content="단계별 성장 코스 | 긍정양육 매거진 마음결">
+  <meta property="og:description" content="영유아부터 사춘기, 다양한 가족 형태까지 지금 우리 집에 맞는 긍정양육 코스를 단계별로 이어 읽어 보세요.">
+  <meta property="og:image" content="https://sinssang.github.io/maumgyeol/assets/ill/hero_12.jpg">
+  <meta property="og:url" content="https://sinssang.github.io/maumgyeol/courses/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/magazine.css">
+  <script>window.MAUMGYEOL_CONFIG={"apiMode":"local","apiEndpoint":"","siteTitle":"마음결","publisher":"대구광역시아동보호전문기관"};</script>
+</head>
+<body data-page="courses">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="../">
+      <span class="brand-mark">마음결<span class="brand-mark-dot">.</span></span>
+      <span class="brand-tag">긍정양육 매거진</span>
+    </a>
+    <div class="header-search-wrap">
+      <button type="button" class="header-search-btn" id="btn-open-search" aria-label="통합 검색 열기">
+        <span class="header-search-left"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14"/></svg><span class="hs-text">아티클·대화 카드·대구 복지자원 716건·행사 통합 검색</span></span>
+        <span class="kbd-hint">/</span>
+      </button>
+    </div>
+    <div class="header-actions">
+      <a class="btn-pill active" href="../courses/" data-nav="courses"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="3.6" cy="12.4" r="1.6"/><circle cx="12.4" cy="3.6" r="1.6"/><path d="M5.2 12.4h4.2a2.2 2.2 0 0 0 0-4.4H6.6a2.2 2.2 0 0 1 0-4.4h4.2"/></svg><span>성장 코스</span></a>
+      <a class="btn-pill primary" href="../finder/"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>내 맞춤 찾기</span></a>
+      <button type="button" class="btn-pill" id="btn-bookmarks" aria-label="북마크함 열기">
+        <svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 2.2h8v11.6L8 11 4 13.8z"/></svg><span class="hide-sm">북마크함</span><span class="badge-count" id="bookmark-count">0</span>
+      </button>
+      <button type="button" class="btn-icon-only" id="btn-theme-toggle" aria-label="화면 테마 전환"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.4 9.6A5.6 5.6 0 0 1 6.4 2.6a5.6 5.6 0 1 0 7 7z"/></svg></button>
+    </div>
+  </div>
+</header>
+<nav class="lounge-nav-bar" aria-label="15개 주제별 라운지">
+  <div class="container lounge-nav-inner">
+    <button type="button" class="btn-all-lounges" id="btn-all-lounges" aria-expanded="false" aria-controls="lounge-drawer"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.4 4h11.2M2.4 8h11.2M2.4 12h11.2"/></svg><span>전체 라운지</span></button>
+    <div class="lounge-scroll">
+      <a class="lounge-pill" href="../"><span>전체 홈</span></a>
+      <a class="lounge-pill course-pill active" href="../courses/"><span>성장 코스</span></a>
+      <a class="lounge-pill" href="../g/infant/"><span>영유아 성장 (0~6세)</span><span class="lp-cnt">9</span></a><a class="lounge-pill" href="../g/elem/"><span>초등 성장 (7~12세)</span><span class="lp-cnt">11</span></a><a class="lounge-pill" href="../g/teen/"><span>청소년 성장 (13~18세)</span><span class="lp-cnt">3</span></a><a class="lounge-pill" href="../g/youth/"><span>청소년 마음 라운지</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/single-grand/"><span>한부모·조손 가정 지원</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/remarry-multi/"><span>재혼·다문화·위탁 가정</span><span class="lp-cnt">5</span></a><a class="lounge-pill" href="../g/adhd-slow/"><span>아이 기질·느린 배움 이해</span><span class="lp-cnt">5</span></a><a class="lounge-pill" href="../g/burnout/"><span>보호자 마음 쉼표·자기돌봄</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/couple/"><span>부부 공동양육·대화</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/daegu-date/"><span>대구 가족·부부 산책 코스</span><span class="lp-cnt">4</span></a><a class="lounge-pill" href="../g/daegu-trip/"><span>대구 가족나들이·계절 축제</span><span class="lp-cnt">53</span></a><a class="lounge-pill" href="../g/welfare/"><span>대구 공적 복지자원 안내</span><span class="lp-cnt">716</span></a><a class="lounge-pill" href="../g/snack/"><span>한눈에 대화 카드</span><span class="lp-cnt">186</span></a><a class="lounge-pill" href="../g/bingo/"><span>주말 가족 미션·빙고</span><span class="lp-cnt">12</span></a><a class="lounge-pill" href="../g/test/"><span>우리 집 마음 온도 점검</span><span class="lp-cnt">3</span></a>
+    </div>
+  </div>
+</nav>
+<div class="lounge-drawer" id="lounge-drawer">
+  <div class="container">
+    <div class="lounge-groups-grid"><div class="lounge-group-col"><h4>단계별 성장 코스</h4><ul class="lounge-group-list"><li><a href="../courses/"><span>성장 코스 전체 보기</span><span style="font-size:11.5px;color:var(--ink-muted);">6</span></a></li><li><a href="../courses/#C01"><span>영유아 따뜻한 양육 코스</span></a></li><li><a href="../courses/#C02"><span>초등·아이 기질 맞춤 코스</span></a></li><li><a href="../courses/#C03"><span>사춘기 소통 회복 코스</span></a></li><li><a href="../courses/#C04"><span>한부모·조손·보호자 쉼표 코스</span></a></li><li><a href="../courses/#C05"><span>다양한 가족(재혼·다문화·위탁) 적응 코스</span></a></li><li data-course-couple="1"><a href="../courses/#C06"><span>부부 공동양육 &amp; 대구 산책 코스</span></a></li></ul></div><div class="lounge-group-col"><h4>성장 단계별 양육</h4><ul class="lounge-group-list"><li><a href="../g/infant/"><span>영유아 성장 (0~6세)</span><span style="font-size:11.5px;color:var(--ink-muted);">9</span></a></li><li><a href="../g/elem/"><span>초등 성장 (7~12세)</span><span style="font-size:11.5px;color:var(--ink-muted);">11</span></a></li><li><a href="../g/teen/"><span>청소년 성장 (13~18세)</span><span style="font-size:11.5px;color:var(--ink-muted);">3</span></a></li><li><a href="../g/youth/"><span>청소년 마음 라운지</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li></ul></div><div class="lounge-group-col"><h4>가정별 맞춤 돌봄</h4><ul class="lounge-group-list"><li><a href="../g/single-grand/"><span>한부모·조손 가정 지원</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li><li><a href="../g/remarry-multi/"><span>재혼·다문화·위탁 가정</span><span style="font-size:11.5px;color:var(--ink-muted);">5</span></a></li><li><a href="../g/adhd-slow/"><span>아이 기질·느린 배움 이해</span><span style="font-size:11.5px;color:var(--ink-muted);">5</span></a></li><li><a href="../g/burnout/"><span>보호자 마음 쉼표·자기돌봄</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li></ul></div><div class="lounge-group-col"><h4>부부·가족 소통</h4><ul class="lounge-group-list"><li><a href="../g/couple/"><span>부부 공동양육·대화</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li><li><a href="../g/daegu-date/"><span>대구 가족·부부 산책 코스</span><span style="font-size:11.5px;color:var(--ink-muted);">4</span></a></li></ul></div><div class="lounge-group-col"><h4>대구 지역생활·복지</h4><ul class="lounge-group-list"><li><a href="../g/daegu-trip/"><span>대구 가족나들이·계절 축제</span><span style="font-size:11.5px;color:var(--ink-muted);">53</span></a></li><li><a href="../g/welfare/"><span>대구 공적 복지자원 안내</span><span style="font-size:11.5px;color:var(--ink-muted);">716</span></a></li></ul></div><div class="lounge-group-col"><h4>함께하는 참여·점검</h4><ul class="lounge-group-list"><li><a href="../g/snack/"><span>한눈에 대화 카드</span><span style="font-size:11.5px;color:var(--ink-muted);">186</span></a></li><li><a href="../g/bingo/"><span>주말 가족 미션·빙고</span><span style="font-size:11.5px;color:var(--ink-muted);">12</span></a></li><li><a href="../g/test/"><span>우리 집 마음 온도 점검</span><span style="font-size:11.5px;color:var(--ink-muted);">3</span></a></li></ul></div></div>
+  </div>
+</div>
+<main class="page-main">
+  <div class="container">
+    <section class="lounge-banner">
+      <div>
+        <div class="lounge-banner-cat">단계별 성장 코스</div>
+        <h1>단계별 긍정양육 코스 (6개 코스)</h1>
+        <p>순서대로 한 걸음씩 이어 읽는 로드맵이에요. 읽은 글은 내 기기에만 기록되어 진행률로 보여 드려요.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;"><a class="btn-pill" href="../finder/"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>내 맞춤 찾기</span></a></div>
+    </section>
+    <div id="courses-family-bar"></div>
+    <div class="family-notice-bar" id="courses-family-guard" style="display:none;">선택하신 가정 형태에 맞춰 부부 전제 코스는 자동으로 숨겼어요.</div>
+    <div class="course-toc" aria-label="코스 바로가기"><a class="course-chip" href="#C01">C01 영유아</a><a class="course-chip" href="#C02">C02 초등 기질</a><a class="course-chip" href="#C03">C03 사춘기</a><a class="course-chip" href="#C04">C04 보호자 쉼표</a><a class="course-chip" href="#C05">C05 다양한 가족</a><a class="course-chip" href="#C06" data-course-couple="1">C06 부부 공동양육</a></div>
+    <section class="course-section" id="C01" data-course-card="C01" data-course-total="6" data-course-slugs="05,17,01,03,L04,L06">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C01</span><span class="cc-count">6단계</span></div>
+          <h2 class="cs-title">영유아 따뜻한 양육 코스</h2>
+          <p class="cc-sum">말이 서툰 아이의 마음을 읽고, 예측 가능한 하루의 안정감을 한 걸음씩 쌓아 가는 6단계 코스예요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C01" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="05">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/05/">
+            <span class="tl-thumb"><img src="../assets/ill/art_05.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 영유아 성장 (0~6세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">떼쓰기 뒤의 마음을 알아채 주는 3단계</strong>
+              <span class="tl-sub">말이 서툰 영유아의 울음과 몸짓을 따뜻하게 읽어주는 방법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="17">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/17/">
+            <span class="tl-thumb"><img src="../assets/ill/art_17.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 영유아 성장 (0~6세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">잠자리·식사 시간을 편안하게 하는 작은 루틴</strong>
+              <span class="tl-sub">그림·노래 신호로 다음 일과를 미리 알려 주는 방법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="01">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/01/">
+            <span class="tl-thumb"><img src="../assets/ill/art_01.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 영유아 성장 (0~6세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">아이의 마음을 여는 감정 읽기 3단계</strong>
+              <span class="tl-sub">행동을 바로잡기 전에 마음을 먼저 알아채 주는 대화법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="03">
+          <span class="tl-dot" aria-hidden="true">4</span>
+          <a class="tl-card" href="../card/03/">
+            <span class="tl-thumb"><img src="../assets/ill/art_03.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">4단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">마음을 편안하게 하는 우리 집 작은 루틴</strong>
+              <span class="tl-sub">예측 가능한 하루가 아이와 보호자 모두에게 안도감을 주어요</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L04">
+          <span class="tl-dot" aria-hidden="true">5</span>
+          <a class="tl-card" href="../card/L04/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L04.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">5단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">말투 한 끗으로 달라지는 아이·가족 소통법</strong>
+              <span class="tl-sub">마음을 여는 말투 · 감정 소모를 줄이는 말투 · 아이 자존감을 세우는 말투와 상황별 대화 6선</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L06">
+          <span class="tl-dot" aria-hidden="true">6</span>
+          <a class="tl-card" href="../card/L06/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L06.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">6단계 · 대구 가족나들이·계절 축제<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">겨울방학, 부담 없이 떠나는 대구 무료 실내 나들이 &amp; 가족 소통 팁</strong>
+              <span class="tl-sub">12월 수성빛예술제부터 무료 도서관·창의융합 체험·수목원 전시관까지, 아이와 웃는 방학 루틴과 외출 말투 가이드</span>
+            </span>
+          </a>
+        </li></ol>
+      
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=temperament"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 우리 아이 기질·일상 돌봄 점검</span></a></div>
+    </section>
+<section class="course-section" id="C02" data-course-card="C02" data-course-total="6" data-course-slugs="02,L02,L07,07,11,12">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C02</span><span class="cc-count">6단계</span></div>
+          <h2 class="cs-title">초등·아이 기질 맞춤 코스</h2>
+          <p class="cc-sum">아이마다 다른 속도와 기질을 이해하고, 약속과 규칙을 함께 만들어 가는 6단계 코스예요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C02" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="02">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/02/">
+            <span class="tl-thumb"><img src="../assets/ill/art_02.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 아이 기질·느린 배움 이해<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">아이마다 다른 속도와 감각: 기질의 이해</strong>
+              <span class="tl-sub">틀린 것이 아니라 저마다 반응하는 방식이 다를 뿐이에요</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L02">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/L02/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L02.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 아이 기질·느린 배움 이해<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">천천히 자라고 자주 눈길이 흩어지는 아이를 위한 일상 루틴 가이드</strong>
+              <span class="tl-sub">시각 일정표·짧은 단계 안내·구체적 격려 대화와 대구 발달·학습 공적 지원 창구</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L07">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/L07/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L07.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 아이 기질·느린 배움 이해<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">감각이 예민하고 에너지가 넘치는 아이를 위한 집 안 10분 놀이와 말 바꾸기</strong>
+              <span class="tl-sub">옷 솔기·소리에 깜짝 놀라거나 잠시도 가만있기 힘든 아이의 마음을 이해하는 집 안 안정 놀이·대화 비교 4선과 대구 발달·심리 공적 지원</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="07">
+          <span class="tl-dot" aria-hidden="true">4</span>
+          <a class="tl-card" href="../card/07/">
+            <span class="tl-thumb"><img src="../assets/ill/art_07.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">4단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">다투지 않고 함께 정하는 스마트폰 약속</strong>
+              <span class="tl-sub">빼앗는 실랑이 대신, 아이와 스스로 지키는 사용 습관 만들기</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="11">
+          <span class="tl-dot" aria-hidden="true">5</span>
+          <a class="tl-card" href="../card/11/">
+            <span class="tl-thumb"><img src="../assets/ill/art_11.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">5단계 · 보호자 마음 쉼표·자기돌봄<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">소리치지 않고 분명한 규칙을 전하는 대화</strong>
+              <span class="tl-sub">감정이 격해지는 순간, 숨 고르기와 존중하는 규칙 안내 3단계</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="12">
+          <span class="tl-dot" aria-hidden="true">6</span>
+          <a class="tl-card" href="../card/12/">
+            <span class="tl-thumb"><img src="../assets/ill/art_12.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">6단계 · 대구 가족나들이·계절 축제<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">추운 겨울에도 따뜻하게: 대구 겨울 축제·실내 가족나들이</strong>
+              <span class="tl-sub">수성구·군위군·대구전역 겨울 축제·실내 체험·육아 공간 안내</span>
+            </span>
+          </a>
+        </li></ol>
+      
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=temperament"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 우리 아이 기질·일상 돌봄 점검</span></a></div>
+    </section>
+<section class="course-section" id="C03" data-course-card="C03" data-course-total="3" data-course-slugs="14,06,L04,04_v2,08,18,L10">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C03</span><span class="cc-count">3단계 + 청소년 페어 4편</span></div>
+          <h2 class="cs-title">사춘기 소통 회복 코스</h2>
+          <p class="cc-sum">날 선 말 뒤의 마음을 읽고 자율성을 존중하며 다시 이어지는 3단계 코스예요. 청소년 자녀가 직접 읽을 수 있는 글 4편을 짝으로 함께 안내해요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C03" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="14">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/14/">
+            <span class="tl-thumb"><img src="../assets/ill/art_14.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 청소년 성장 (13~18세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">사춘기 자녀의 날 선 말 뒤 감정 읽기</strong>
+              <span class="tl-sub">거친 말투 너머의 마음을 읽고 대화의 문을 여는 법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="06">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/06/">
+            <span class="tl-thumb"><img src="../assets/ill/art_06.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 청소년 성장 (13~18세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">사춘기 자녀의 자율성 존중과 건강한 경계</strong>
+              <span class="tl-sub">스스로 서려는 마음은 응원하고, 안전의 약속은 함께 지키는 대화법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L04">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/L04/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L04.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">말투 한 끗으로 달라지는 아이·가족 소통법</strong>
+              <span class="tl-sub">마음을 여는 말투 · 감정 소모를 줄이는 말투 · 아이 자존감을 세우는 말투와 상황별 대화 6선</span>
+            </span>
+          </a>
+        </li></ol>
+      <div class="tl-pair"><h4><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="5.6" r="2.2"/><path d="M1.8 13.4a4.2 4.2 0 0 1 8.4 0"/><circle cx="11.6" cy="6.4" r="1.7"/><path d="M11.4 9.6a3.4 3.4 0 0 1 3 3.6"/></svg><span>자녀와 함께 읽는 청소년 페어</span></h4><ol class="tl-list pair"><li class="tl-step" data-step-slug="04_v2">
+          <span class="tl-dot" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 13.6S2.2 10 2.2 6a3 3 0 0 1 5.8-1.1A3 3 0 0 1 13.8 6c0 4-5.8 7.6-5.8 7.6z"/></svg></span>
+          <a class="tl-card" href="../card/04_v2/">
+            <span class="tl-thumb"><img src="../assets/ill/art_04_v2.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">청소년 독자용 페어 · 청소년 마음 라운지<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">어른들 말이 답답하게 느껴질 때</strong>
+              <span class="tl-sub">서로 부딪히지 않고 내 마음을 지키는 작은 방법들</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="08">
+          <span class="tl-dot" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 13.6S2.2 10 2.2 6a3 3 0 0 1 5.8-1.1A3 3 0 0 1 13.8 6c0 4-5.8 7.6-5.8 7.6z"/></svg></span>
+          <a class="tl-card" href="../card/08/">
+            <span class="tl-thumb"><img src="../assets/ill/art_08.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">청소년 독자용 페어 · 청소년 마음 라운지<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">화가 올라올 때 내 마음 안전하게 다스리기</strong>
+              <span class="tl-sub">욱하는 순간에 나도, 관계도 다치지 않도록 숨 고르는 방법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="18">
+          <span class="tl-dot" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 13.6S2.2 10 2.2 6a3 3 0 0 1 5.8-1.1A3 3 0 0 1 13.8 6c0 4-5.8 7.6-5.8 7.6z"/></svg></span>
+          <a class="tl-card" href="../card/18/">
+            <span class="tl-thumb"><img src="../assets/ill/art_18.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">청소년 독자용 페어 · 청소년 마음 라운지<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">남과 비교하지 않고 나만의 속도 인정하기</strong>
+              <span class="tl-sub">주변 시선으로 마음이 작아질 때 내 강점과 리듬을 지켜 내는 방법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L10">
+          <span class="tl-dot" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 13.6S2.2 10 2.2 6a3 3 0 0 1 5.8-1.1A3 3 0 0 1 13.8 6c0 4-5.8 7.6-5.8 7.6z"/></svg></span>
+          <a class="tl-card" href="../card/L10/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L10.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">청소년 독자용 페어 · 청소년 마음 라운지<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">시험·친구·집안 분위기 때문에 답답할 때: 청소년 1분 마음 Q&amp;A와 말 건네기 연습</strong>
+              <span class="tl-sub">속마음을 꺼내기 어려울 때 보호자·친구에게 내 생각을 부드럽게 전하는 말 바꾸기 5선과 비밀이 지켜지는 무료 상담 안내</span>
+            </span>
+          </a>
+        </li></ol></div>
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=teen"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 사춘기 소통 온도 체크</span></a></div>
+    </section>
+<section class="course-section" id="C04" data-course-card="C04" data-course-total="5" data-course-slugs="13,L05,09,L09,11">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C04</span><span class="cc-count">5단계</span></div>
+          <h2 class="cs-title">한부모·조손·보호자 쉼표 코스</h2>
+          <p class="cc-sum">혼자 또는 조부모님과 함께 아이를 돌보는 보호자가 마음을 먼저 돌보고, 공적 돌봄을 편하게 이어 가는 5단계 코스예요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C04" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="13">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/13/">
+            <span class="tl-thumb"><img src="../assets/ill/art_13.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 한부모·조손 가정 지원<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">완벽한 어른이 아니어도 괜찮아요: 보호자 마음 돌보기</strong>
+              <span class="tl-sub">한부모·조손·맞벌이 보호자를 위한 일상 마음 충전과 공적 돌봄 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L05">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/L05/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L05.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 한부모·조손 가정 지원<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">한부모·조손 가정을 위한 대구 공적 돌봄·생활 지원 활용 가이드</strong>
+              <span class="tl-sub">수성구·군위군·대구전역 신청 순서부터 아이돌봄 확대 지원·양육비·교육비·마음 돌봄까지 한눈에 정리</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="09">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/09/">
+            <span class="tl-thumb"><img src="../assets/ill/art_09.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 대구 공적 복지자원 안내<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원</strong>
+              <span class="tl-sub">수성구·군위군·대구 가정이 바로 이용할 수 있는 공식 복지·돌봄·상담 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L09">
+          <span class="tl-dot" aria-hidden="true">4</span>
+          <a class="tl-card" href="../card/L09/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L09.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">4단계 · 대구 가족나들이·계절 축제<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">책·장난감·돌봄까지 무료로 누리는 대구 수성구·군위군 공공 도서관과 육아지원 공간</strong>
+              <span class="tl-sub">범어·용학·고산·삼국유사군위도서관부터 육아종합지원센터·공동육아나눔터·다함께돌봄·드림스타트·대구어린이세상까지 실전 이용법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="11">
+          <span class="tl-dot" aria-hidden="true">5</span>
+          <a class="tl-card" href="../card/11/">
+            <span class="tl-thumb"><img src="../assets/ill/art_11.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">5단계 · 보호자 마음 쉼표·자기돌봄<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">소리치지 않고 분명한 규칙을 전하는 대화</strong>
+              <span class="tl-sub">감정이 격해지는 순간, 숨 고르기와 존중하는 규칙 안내 3단계</span>
+            </span>
+          </a>
+        </li></ol>
+      
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=battery"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 보호자 마음 배터리 점검</span></a></div>
+    </section>
+<section class="course-section" id="C05" data-course-card="C05" data-course-total="5" data-course-slugs="L01,15,03,01,09">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C05</span><span class="cc-count">5단계</span></div>
+          <h2 class="cs-title">다양한 가족(재혼·다문화·위탁) 적응 코스</h2>
+          <p class="cc-sum">서로의 속도를 존중하며 새로운 가족의 일상을 만들고 대구 공적 지원을 편하게 이어 가는 5단계 코스예요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C05" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="L01">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/L01/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L01.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 재혼·다문화·위탁 가정<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">서로의 속도로 가족이 되어 가는 시간: 재혼·다문화·위탁 가정 일상 대화 가이드</strong>
+              <span class="tl-sub">다른 생활 습관과 언어·배경을 존중하며 편안하게 어우러지는 일상 대화와 대구 공적 지원 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="15">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/15/">
+            <span class="tl-thumb"><img src="../assets/ill/art_15.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 재혼·다문화·위탁 가정<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">재혼·다문화·위탁 가족 마음 잇기와 공적 지원</strong>
+              <span class="tl-sub">재혼·다문화·위탁 가정이 일상의 신뢰를 쌓고 대구 공적 지원을 활용하는 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="03">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/03/">
+            <span class="tl-thumb"><img src="../assets/ill/art_03.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">마음을 편안하게 하는 우리 집 작은 루틴</strong>
+              <span class="tl-sub">예측 가능한 하루가 아이와 보호자 모두에게 안도감을 주어요</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="01">
+          <span class="tl-dot" aria-hidden="true">4</span>
+          <a class="tl-card" href="../card/01/">
+            <span class="tl-thumb"><img src="../assets/ill/art_01.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">4단계 · 영유아 성장 (0~6세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">아이의 마음을 여는 감정 읽기 3단계</strong>
+              <span class="tl-sub">행동을 바로잡기 전에 마음을 먼저 알아채 주는 대화법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="09">
+          <span class="tl-dot" aria-hidden="true">5</span>
+          <a class="tl-card" href="../card/09/">
+            <span class="tl-thumb"><img src="../assets/ill/art_09.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">5단계 · 대구 공적 복지자원 안내<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">혼자 감당하지 않아도 돼요: 우리 동네 양육·돌봄 공적 자원</strong>
+              <span class="tl-sub">수성구·군위군·대구 가정이 바로 이용할 수 있는 공식 복지·돌봄·상담 안내</span>
+            </span>
+          </a>
+        </li></ol>
+      
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=battery"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 보호자 마음 배터리 점검</span></a></div>
+    </section>
+<section class="course-section couple" id="C06" data-course-card="C06" data-course-couple="1" data-course-total="5" data-course-slugs="10,16,L03,L08,L04">
+      <div class="cs-head">
+        <div>
+          <div class="cc-head"><span class="cc-id">C06</span><span class="cc-count">5단계</span><span class="cc-couple">부부 전용</span></div>
+          <h2 class="cs-title">부부 공동양육 &amp; 대구 산책 코스</h2>
+          <p class="cc-sum">함께 양육하는 부부가 서로 존중하고 맞돌봄 호흡을 맞추며, 대구 카페·산책길에서 마음을 나누는 5단계 코스예요.</p>
+        </div>
+        <div class="cs-progress"><div class="cc-progress" data-course-progress="C06" aria-live="polite"></div><div class="course-meter"><span data-progress-bar style="width:0%"></span></div></div>
+      </div>
+      <ol class="tl-list"><li class="tl-step" data-step-slug="10">
+          <span class="tl-dot" aria-hidden="true">1</span>
+          <a class="tl-card" href="../card/10/">
+            <span class="tl-thumb"><img src="../assets/ill/art_10.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">1단계 · 부부 공동양육·대화<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">아이 앞에서 존중을 보여주는 부부·공동양육 소통</strong>
+              <span class="tl-sub">의견이 달라도 서로를 지지하고 차분히 조율하는 대화법</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="16">
+          <span class="tl-dot" aria-hidden="true">2</span>
+          <a class="tl-card" href="../card/16/">
+            <span class="tl-thumb"><img src="../assets/ill/art_16.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">2단계 · 부부 공동양육·대화<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">함께 키우는 두 양육자의 돌봄 호흡 맞추기와 대구 카페·산책 쉼표</strong>
+              <span class="tl-sub">맞돌봄 분담·나-전달법 4단계·화해 대화와 대구 카페 산책 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L03">
+          <span class="tl-dot" aria-hidden="true">3</span>
+          <a class="tl-card" href="../card/L03/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L03.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">3단계 · 대구 가족·부부 산책 코스<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">나란히 걸으며 마음을 맞추는 대구 2시간 산책 코스 &amp; 대화 질문 4선</strong>
+              <span class="tl-sub">수성못 둘레길·앞산 빨래터공원과 하늘다리에서 두 보호자가 부담 없이 대화를 여는 주말 산책 안내</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L08">
+          <span class="tl-dot" aria-hidden="true">4</span>
+          <a class="tl-card" href="../card/L08/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L08.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">4단계 · 대구 가족·부부 산책 코스<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">따뜻한 차 한 잔과 걷는 대구 겨울 산책 코스 &amp; 양육관 맞추는 부부 1분 Q&amp;A</strong>
+              <span class="tl-sub">중구 근대골목 청라언덕·달성 송해공원 옥연지 둘레길 산책 코스와 서로 다른 양육 기준을 부드럽게 조율하는 대화 가이드</span>
+            </span>
+          </a>
+        </li><li class="tl-step" data-step-slug="L04">
+          <span class="tl-dot" aria-hidden="true">5</span>
+          <a class="tl-card" href="../card/L04/">
+            <span class="tl-thumb"><img src="../assets/ill/art_L04.jpg" alt="" loading="lazy"></span>
+            <span class="tl-body">
+              <span class="tl-meta">5단계 · 초등 성장 (7~12세)<span class="tl-done" hidden><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8.4l3.2 3.2L13 4.6"/></svg>읽었어요</span></span>
+              <strong class="tl-title">말투 한 끗으로 달라지는 아이·가족 소통법</strong>
+              <span class="tl-sub">마음을 여는 말투 · 감정 소모를 줄이는 말투 · 아이 자존감을 세우는 말투와 상황별 대화 6선</span>
+            </span>
+          </a>
+        </li></ol>
+      
+      <div class="cs-foot"><a class="btn-pill" href="../g/test/?t=battery"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 1.8l1.5 3.9 3.9 1.5-3.9 1.5L8 12.6 6.5 8.7 2.6 7.2l3.9-1.5z"/><path d="M12.6 11.4v2.4M11.4 12.6h2.4"/></svg><span>연관 점검: 보호자 마음 배터리 점검</span></a></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+      <div>
+        <strong style="font-size:16px;">따뜻한 마음 도움기관</strong>
+        <p style="margin:3px 0 0;font-size:13px;color:var(--ink-muted);">혼자 고민하지 않으셔도 괜찮아요. 언제든 편하게 문을 두드릴 수 있는 공적 안내 창구예요.</p>
+      </div>
+      <button type="button" class="btn-pill" data-open-suggest><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="3.4" width="12" height="9.2" rx="1.6"/><path d="M2.4 4.6 8 9l5.6-4.4"/></svg><span>다뤄주었으면 하는 주제 제안</span></button>
+    </div>
+    <div class="footer-help-grid">
+    <div class="footer-help-card">
+      <h4>보건복지상담센터</h4>
+      <p>양육·돌봄·생활지원 공적 자원 안내</p>
+      <a class="tel-btn" href="tel:129"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>129</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>가족센터 대표전화</h4>
+      <p>수성구·군위군가족센터 부모교육·가족상담·온가족보듬사업</p>
+      <a class="tel-btn" href="tel:15779337"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1577-9337</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>청소년전화 1388</h4>
+      <p>청소년·보호자 24시간 무료 마음 상담</p>
+      <a class="tel-btn" href="tel:1388"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1388</span></a>
+    </div>
+    <div class="footer-help-card">
+      <h4>대구광역시아동보호전문기관</h4>
+      <p>가정 내 어려움이 있을 때 담당 상담원에게 편하게 연락해 주세요.</p>
+      <span style="font-size:12.5px;font-weight:700;color:var(--accent);">담당 상담원 안내 채널</span>
+    </div></div>
+    <div class="footer-bottom">
+      <div>
+        <span class="footer-publisher">발행: 대구광역시아동보호전문기관</span> · 긍정양육 매거진 마음결
+        <div style="margin-top:4px;">대구 가정과 아이의 따뜻한 일상을 함께합니다</div>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="../courses/">성장 코스</a>
+        <a href="../finder/">내 맞춤 찾기</a>
+        <a href="../g/welfare/">대구 공적 복지자원</a>
+        <a href="../g/snack/">한눈에 대화 카드</a>
+        <a href="../g/test/">우리 집 마음 온도 점검</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- 통합 검색 모달 -->
+<div class="modal-backdrop" id="modal-search" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-search-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-search-title">통합 검색</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <input type="search" id="global-search-input" class="text-input" style="width:100%;" placeholder="검색어를 입력해 주세요 (예: 감정, 스마트폰, 수성구, 돌봄, 빛예술제)">
+    <div class="search-results-area" id="global-search-results">
+      <p style="color:var(--ink-muted);font-size:13.5px;margin:0;">아티클 28편, 한눈에 대화 카드, 대구 공적 복지자원 716건, 지역행사 53건을 한 번에 찾아보세요.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 북마크함 모달 -->
+<div class="modal-backdrop" id="modal-bookmarks" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-bm-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-bm-title">내 북마크함</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <div id="bookmark-modal-body"></div>
+  </div>
+</div>
+
+<!-- 다뤄주었으면 하는 주제 제안 모달 (비공개) -->
+<div class="modal-backdrop" id="modal-suggest" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-suggest-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-suggest-title">다뤄주었으면 하는 주제 제안</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <p style="margin:0 0 14px;font-size:13.5px;color:var(--ink-secondary);">다음 호에서 보고 싶은 양육·대화·대구 지역정보 주제를 편하게 제안해 주세요. 제안 내용은 외부에 공개되지 않으며, 개인정보(실명·연락처·주소)는 적지 말아 주세요.</p>
+    <div id="suggest-msg" class="form-msg" role="alert"></div>
+    <form id="suggest-form">
+      <div class="form-field">
+        <label for="suggest-category">관심 분야</label>
+        <select id="suggest-category">
+          <option value="성장 단계별 양육">성장 단계별 양육</option>
+          <option value="가정별 맞춤 돌봄">가정별 맞춤 돌봄</option>
+          <option value="부부·가족 소통">부부·가족 소통</option>
+          <option value="대구 지역생활·복지">대구 지역생활·복지</option>
+          <option value="함께하는 참여·점검">함께하는 참여·점검</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="suggest-text">제안할 주제 (150자 이내)</label>
+        <textarea id="suggest-text" rows="3" maxlength="150" placeholder="예: 초등 아이와 주말에 함께 가기 좋은 대구 무료 도서관이나 체험 공간을 소개해 주세요."></textarea>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn-pill" data-close-modal>닫기</button>
+        <button type="submit" class="btn-pill primary">비공개로 제안 보내기</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 조용한 긴급 도움기관 안내 모달 -->
+<div class="modal-backdrop" id="modal-urgent-help" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-urgent-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <h2 id="modal-urgent-title">지금 바로 도움을 받으실 수 있어요</h2>
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+    </div>
+    <p style="margin:0 0 12px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">주제 제안함은 일반 편집 기획용으로 운영되어 실시간 응답이 어렵습니다. 지금 가정이나 아이의 안전이 걱정되시거나 즉각적인 상담이 필요하시다면 아래 공적 도움기관으로 바로 연락해 주세요.</p>
+    <div class="urgent-help-list">
+      <div class="urgent-help-item">
+        <div><strong>긴급 안전 보호 (경찰청)</strong><div style="font-size:12.5px;color:var(--ink-muted);">24시간 즉시 연결</div></div>
+        <a class="tel-btn" href="tel:112"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>112</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>보건복지상담센터</strong><div style="font-size:12.5px;color:var(--ink-muted);">긴급 돌봄·복지 상담</div></div>
+        <a class="tel-btn" href="tel:129"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>129</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>청소년전화 1388</strong><div style="font-size:12.5px;color:var(--ink-muted);">청소년·보호자 24시간 무료 상담</div></div>
+        <a class="tel-btn" href="tel:1388"><svg class="ico" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.2 2.4h2.4l1.1 2.9-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 2.9 1.1v2.4a1.4 1.4 0 0 1-1.5 1.4A10.6 10.6 0 0 1 1.8 3.9a1.4 1.4 0 0 1 1.4-1.5z"/></svg><span>1388</span></a>
+      </div>
+      <div class="urgent-help-item">
+        <div><strong>대구광역시아동보호전문기관</strong><div style="font-size:12.5px;color:var(--ink-muted);">담당 상담원에게 언제든 편하게 연락해 주세요</div></div>
+        <span style="font-size:12.5px;font-weight:700;color:var(--accent);">공식 기관</span>
+      </div>
+    </div>
+    <div style="text-align:right;">
+      <button type="button" class="btn-pill primary" data-close-modal>확인했어요</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../assets/js/api_adapter.js"></script>
+<script src="../assets/js/portal.js"></script>
+</body>
+</html>
